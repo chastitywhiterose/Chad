@@ -1652,4 +1652,14 @@ Genesis 1:29 Then God said, “I now give you every seed-bearing plant on the fa
 
 "What did you have in mind?" asked Stacy.
 
-"Obviously, I have met your father, but it is time for you to meet my father!"
+"Obviously, I have met your father, but it is time for you to meet my father!", said Chad.
+
+"Okay, I will meet your father, but why do you want me to?" asked Stacy.
+
+"Because I want you to know what kind of family you're getting into", said Chad.
+
+"If they are anything like you, I am sure we will get along fine", said Stacy.
+
+"Then go home and pack your things, because we are driving to St. Louis!" said Chad.
+
+Stacy went home to pack and Chad stayed at the river and prayed for wisdom and forgiveness. Forgiveness not for anything he had done, but forgiveness in advance what he was going to do by bringing Stacy to meet his father.
