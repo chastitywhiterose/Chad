@@ -1582,3 +1582,36 @@ Stacy followed Chad after he left the church yard and they talked.
 
 "Are you kidding? He was being rude to John who was asking good questions, and besides, I haven't had this much fun in years. My father can be quite selfish and hateful though he claims to be righteous because he is a pastor. He is wrong to say you are not a good Christian," said Stacy.
 
+"Thanks, Stacy. I really try to do what is right, but I am not perfect and I got really angry with what the pastor was saying."
+
+"What did he say they got you so angry?", asked Stacy.
+
+"It was two things really. First, he was against don't ask don't tell because he wants homosexuals to be identified and executed. Second, it was the implication that somehow homosexual rape was worse than heterosexual rape. Nobody should be raping anyone, and I think God was actually more merciful than I would have been. I don't think I would have even saved Lot, but that is why I am not God nor the judge. I hope that God is merciful to me and my gay friends, just like in the Parable of the 3 Gays that I told the children", said Chad.
+
+"That was a good Story. I didn't know you cared so much about the homosexuals, Chad", said Stacy.
+
+"Of course I do. They are still people, and they are still God's children. I don't believe them to be any better or worse than I am just because they were born with different feelings than heterosexuals have", said Chad.
+
+"Chad, where exactly are we?" asked Stacy.
+
+"We are in the woods near the river. Every week I go down to the river to pray and ask God for guidance on what I should do to live according to his will. I am really confused about what just happened at church and I know I caused a lot of trouble, even if I had the right intentions."
+
+"Chad, you said you had gay friends. Was this because you were worried about them?"
+
+"I only know two gay people, and one of them committed suicide years ago."
+
+"Who was he?", asked Stacy.
+
+"His name was Adam. In elementary school, he once wrote a love note to another boy in class named Steve. One of the mean bullies in the class found it and made fun of Adam. They said, "God made Adam and Eve, not Adam and Steve". The 6-year-old boy Adam was called a faggot and a homosexual. These were words I didn't even understand at the time, but I told the meanest boy, Bruce, to stop picking on Adam. When he didn't stop, I punched him in the face and broke his nose. I got in big trouble of course, but I was angry and didn't know what else to do."
+
+"But what happened to Adam?" asked Stacy?
+
+"The bullying never stopped. At a certain point Adam jumped off a bridge and died. He couldn't take it anymore. Ever since then, when I hear people say that homosexuals go to hell, I can't help but think of Adam, who was clearly gay, but didn't really do anything wrong. That is why I must believe in a God who has mercy on the homosexuals and punishes those who did nothing but hurt them."
+
+Chad began to move the big rocks away from the flow of water. Stacy saw this and decided to ask him about it.
+
+"Chad, why are you moving the rocks?", asked Stacy.
+
+"I move the largest rocks so that the water can flow and stay clean for the animals to drink. Water that stays in the same place becomes filthy and full of disease. The animals have to drink water from somewhere, and the cleaner I can make it for them, the better.
+
+"Chad, you are full of compassion for everyone. You care about everyone whether they are human or another animal, whether they are straight or gay, male or female.
