@@ -1434,11 +1434,11 @@ Genesis 19:5 They called out to Lot and asked, “Where are the men who came to 
 
 "I only use the King James Bible because I can get copies cheaply and it is out of copyright, so I don't have to pay royalties for using it. But I recommend using whatever helps you in your studies. In any case, the point of the story is that the people in the city were so wicked that men wanted to have sex with men. Because Lot was righteous and tried to protect his guests, they warned him to flee so that his family could be spared from God's judgment," said Mark.
 
-"I must disagree, Pastor. Lot was not righteous by any stretch of the imagination. Consider verse 8, where he offered his virgin daughters to the men of Sodom and asked them to rape his daughters instead of his guests. He doesn't sound like he is any better than the wicked men of Sodom", said Chad.
+"Pastor, Lot was not very righteous. Consider verse 8, where he offered his virgin daughters to the men of Sodom and asked them to rape his daughters instead of his guests. He doesn't sound like he is any better than the wicked men of Sodom", said Chad.
 
 "Look, Chad, I must agree with you on that. Lot was not perfect, but even he recognized that raping women is not as sinful as men raping other men. He was offering his daughters as the lesser of two evils", said Mark.
 
-"How does this story relate to the military policy of Don't Ask, Don't Tell?" asked Chad.
+"I am not sure if raping Lot's daughters was the lesser of the two evils, but how does this story relate to the military policy of Don't Ask, Don't Tell?" asked Chad.
 
 "My message is simple: as a society, the United States of America has become too accepting of homosexuals and their depraved lifestyle. We must vote against politicians who are lenient on sexual sin, or else God will have no choice but to judge us just as he did Sodom and Gomorrah," said Mark.
 
@@ -1567,3 +1567,18 @@ John 3:16 For God so loved the world, that he gave his only begotten Son, that w
 "You are in no way qualified to tell me what the story means, and you are not nearly as much of a good Christian as I thought you were," said Mark.
 
 "Pastor, your opinion of me does not matter. This is between God and me. For the record, the story I told is based on God's judgment in Matthew chapter 25 starting at verse 31. I mixed it with the parable of the talents by turning the three servants into homosexuals for the sake of making a point that the children will remember on the day you tell them that God hates them for being homosexual or whatever sin you are picking on at the time. Am I perfect? No, but take the log out of your eye before you judge the speck in mine. I will let God be the judge between us when the day comes," said Chad.
+
+# Chapter 21: Down to the River to Pray
+
+Stacy followed Chad after he left the church yard and they talked.
+
+"Don't feel bad about what my dad said, Chad. You were right, he did miss the point of the Sodom and Gomorrah story. So did I, but I like the way to explained it to him", said Stacy.
+
+"What was special about what I said?" asked Chad.
+
+"Where others only see God's judgment, you see that God saved Lot, not because he deserved it, but because he attempted to protect his guests, even though he was flawed. He was probably the closest to righteous there was, but still made mistakes", said Stacy.
+
+"Lot represents us all, Stacy. None of us are perfect, but righteousness is trying to do the right thing in the best way we know how. Pastor Mark was right that Lot was probably trying to do the right thing, though I think Lot sending his daughters into a crowd to be raped is probably not the right thing and could be the greater of two evils. More importantly, Stacy, I want to ask you, Stacy, did I do the right thing to interrupt Pastor Mark's sermon?"
+
+"Are you kidding? He was being rude to John who was asking good questions, and besides, I haven't had this much fun in years. My father can be quite selfish and hateful though he claims to be righteous because he is a pastor. He is wrong to say you are not a good Christian," said Stacy.
+
