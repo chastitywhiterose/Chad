@@ -1570,9 +1570,9 @@ John 3:16 For God so loved the world, that he gave his only begotten Son, that w
 
 # Chapter 21: Down to the River to Pray
 
-Stacy followed Chad after he left the church yard and they talked.
+Stacy followed Chad after he left the churchyard, and they talked.
 
-"Don't feel bad about what my dad said, Chad. You were right, he did miss the point of the Sodom and Gomorrah story. So did I, but I like the way to explained it to him", said Stacy.
+"Don't feel bad about what my dad said, Chad. You were right when you said my dad missed the point of the Sodom and Gomorrah story. So did I, but I like the way you explained it to him", said Stacy.
 
 "What was special about what I said?" asked Chad.
 
@@ -1580,13 +1580,13 @@ Stacy followed Chad after he left the church yard and they talked.
 
 "Lot represents us all, Stacy. None of us are perfect, but righteousness is trying to do the right thing in the best way we know how. Pastor Mark was right that Lot was probably trying to do the right thing, though I think Lot sending his daughters into a crowd to be raped is probably not the right thing and could be the greater of two evils. More importantly, Stacy, I want to ask you, Stacy, did I do the right thing to interrupt Pastor Mark's sermon?"
 
-"Are you kidding? He was being rude to John who was asking good questions, and besides, I haven't had this much fun in years. My father can be quite selfish and hateful though he claims to be righteous because he is a pastor. He is wrong to say you are not a good Christian," said Stacy.
+"Are you kidding? He was being rude to John, who was asking good questions, and besides, I haven't had this much fun in years. My father can be quite selfish and hateful, though he claims to be righteous because he is a pastor. He is wrong to say you are not a good Christian," said Stacy.
 
-"Thanks, Stacy. I really try to do what is right, but I am not perfect and I got really angry with what the pastor was saying."
+"Thanks, Stacy. I really try to do what is right, but I am not perfect, and I got really angry with what the pastor was saying."
 
-"What did he say they got you so angry?", asked Stacy.
+"What did he say that got you so angry?" asked Stacy.
 
-"It was two things really. First, he was against don't ask don't tell because he wants homosexuals to be identified and executed. Second, it was the implication that somehow homosexual rape was worse than heterosexual rape. Nobody should be raping anyone, and I think God was actually more merciful than I would have been. I don't think I would have even saved Lot, but that is why I am not God nor the judge. I hope that God is merciful to me and my gay friends, just like in the Parable of the 3 Gays that I told the children", said Chad.
+"It was two things, really. First, he was against don't ask, don't tell because he wants homosexuals to be identified and executed. Second, it was the implication that somehow homosexual rape was worse than heterosexual rape. Nobody should be raping anyone, and I think God was actually more merciful than I would have been. I don't think I would have even saved Lot, but that is why I am not God nor the judge. I hope that God is merciful to my gay friends and me, just like in the Parable of the 3 Gays that I told the children", said Chad.
 
 "That was a good Story. I didn't know you cared so much about the homosexuals, Chad", said Stacy.
 
@@ -1594,39 +1594,39 @@ Stacy followed Chad after he left the church yard and they talked.
 
 "Chad, where exactly are we?" asked Stacy.
 
-"We are in the woods near the river. Every week I go down to the river to pray and ask God for guidance on what I should do to live according to his will. I am really confused about what just happened at church and I know I caused a lot of trouble, even if I had the right intentions."
+"We are in the woods near the river. Every week I go down to the river to pray and ask God for guidance on what I should do to live according to his will. I am really confused about what just happened at church, and I know I caused a lot of trouble, even if I had the right intentions."
 
 "Chad, you said you had gay friends. Was this because you were worried about them?"
 
 "I only know two gay people, and one of them committed suicide years ago."
 
-"Who was he?", asked Stacy.
+"Who was he?" asked Stacy.
 
-"His name was Adam. In elementary school, he once wrote a love note to another boy in class named Steve. One of the mean bullies in the class found it and made fun of Adam. They said, "God made Adam and Eve, not Adam and Steve". The 6-year-old boy Adam was called a faggot and a homosexual. These were words I didn't even understand at the time, but I told the meanest boy, Bruce, to stop picking on Adam. When he didn't stop, I punched him in the face and broke his nose. I got in big trouble of course, but I was angry and didn't know what else to do."
+"His name was Adam. In elementary school, he once wrote a love note to another boy in class named Steve. One of the mean bullies in the class found it and made fun of Adam. They said, "God made Adam and Eve, not Adam and Steve". The 6-year-old boy Adam was called a faggot and a homosexual. These were words I didn't even understand at the time, but I told the meanest boy, Bruce, to stop picking on Adam. When he didn't stop, I punched him in the face and broke his nose. I got in big trouble, of course, but I was angry and didn't know what else to do."
 
-"But what happened to Adam?" asked Stacy?
+"But what happened to Adam?" asked Stacy.
 
-"The bullying never stopped. At a certain point Adam jumped off a bridge and died. He couldn't take it anymore. Ever since then, when I hear people say that homosexuals go to hell, I can't help but think of Adam, who was clearly gay, but didn't really do anything wrong. That is why I must believe in a God who has mercy on the homosexuals and punishes those who did nothing but hurt them."
+"The bullying never stopped. One day, Adam found his father's gun and shot himself and died. He couldn't take it anymore. Ever since then, when I hear people say that homosexuals go to hell, I can't help but think of Adam, who was clearly gay, but didn't really do anything wrong. That is why I must believe in a God who has mercy on the homosexuals and punishes those who did nothing but hurt them."
 
 Chad began to move the big rocks away from the flow of water. Stacy saw this and decided to ask him about it.
 
-"Chad, why are you moving the rocks?", asked Stacy.
+"Chad, why are you moving the rocks?" asked Stacy.
 
 "I move the largest rocks so that the water can flow and stay clean for the animals to drink. Water that stays in the same place becomes filthy and full of disease. The animals have to drink water from somewhere, and the cleaner I can make it for them, the better.
 
 "Chad, you are full of compassion for everyone. You care about everyone whether they are human or another animal, whether they are straight or gay, male or female."
 
-"Yes I do. However, I can't save them from harm in either this life or the next. I often wonder what will happen to people like Adam. Children like him are told that God hates them. One group who calls themselves the Westboro Baptist Church go to events and hold signs that say things like "Fags Die, God Laughs". I don't think anyone who is so full of hate can be a Christian.
+"Yes, I do. However, I can't save them from harm in either this life or the next. I often wonder what will happen to people like Adam. Children like him are told that God hates them. One group that calls itself the Westboro Baptist Church goes to events and holds signs that say things like "Fags Die, God Laughs". I don't think anyone so full of hate can be a Christian.
 
-"What about those who kill animals for food?", said Stacy.
+"What about those who kill animals for food?" said Stacy.
 
-"I don't think you can love God while killing the innocent. I don't think that we need to eat animals nor do we need to have religious ritual sacrifices."
+"I don't think you can love God while killing the innocent. I don't think that we need to eat animals, nor do we need to have religious ritual sacrifices."
 
-"I agree with you, Chad. I don't know how to talk to others about it, but I think the Christian way is the Vegan way. I just don't know how to explain my viewpoint or what to do about the parts of the bible containing animal sacrifice. What is your opinion on the difficult verses."
+"I agree with you, Chad. I don't know how to talk to others about it, but I think the Christian way is the Vegan way. I just don't know how to explain my viewpoint or what to do about the parts of the Bible containing animal sacrifice. What is your opinion on the difficult verses?"
 
-"I don't really know which parts of the Bible to believe either. Maybe I am just cherry picking the parts I like and ignoring the others. But I am inspired by Daniel and his friends who refused the king's meat and ate only vegetables. I also don't believe we were ever made to eat animals. God clearly said in the book of Genesis that the  plants were for humans and animals to eat. That is how it was in the Garden of Eden before there was any sin.
+"I don't really know which parts of the Bible to believe either. Maybe I am just cherry-picking the parts I like and ignoring the others. But I am inspired by Daniel and his friends who refused the king's meat and ate only vegetables. I also don't believe we were ever made to eat animals. God clearly said in the book of Genesis that the plants were for humans and animals to eat. That is how it was in the Garden of Eden before there was any sin.
 
-## Genesis 1:29 
+## Genesis 1:29
 
 ---
 
@@ -1640,19 +1640,19 @@ Genesis 1:29 Then God said, “I now give you every seed-bearing plant on the fa
 
 "If you want to live the way God intended, we could first buy some apples and oranges and then take off our clothes and eat them," said Stacy.
 
-"Save it for the honeymoon Stacy!", said Chad.
+"Save it for the honeymoon, Stacy!" said Chad.
 
-"I look forward to it, Chad. But when are are getting married?" said Stacy.
+"I look forward to it, Chad. But when are we getting married?" said Stacy.
 
 "Stacy, are you joking or do you really want to marry me?"
 
-"I'm not joking. As long as I live I don't expect to find another man who loves everyone equally, including the animals and even the homosexuals. You have God's love in everything you do. I know you are not perfect, but you are as close to perfect as a human can get.
+"I'm not joking. As long as I live, I don't expect to find another man who loves everyone equally, including the animals and even the homosexuals. You have God's love in everything you do. I know you are not perfect, but you are as close to perfect as a human can get.
 
-"If you're that serious, there is one thing we should do, before our relationship goes any further," said Chad.
+"If you're that serious, there is one thing we should do before our relationship goes any further," said Chad.
 
 "What did you have in mind?" asked Stacy.
 
-"Obviously, I have met your father, but it is time for you to meet my father!", said Chad.
+"Obviously, I have met your father, but it is time for you to meet my father!" said Chad.
 
 "Okay, I will meet your father, but why do you want me to?" asked Stacy.
 
@@ -1662,4 +1662,4 @@ Genesis 1:29 Then God said, “I now give you every seed-bearing plant on the fa
 
 "Then go home and pack your things, because we are driving to St. Louis!" said Chad.
 
-Stacy went home to pack and Chad stayed at the river and prayed for wisdom and forgiveness. Forgiveness not for anything he had done, but forgiveness in advance what he was going to do by bringing Stacy to meet his father.
+Stacy went home to pack, and Chad stayed at the river and prayed for wisdom and forgiveness. Forgiveness not for anything he had done, but forgiveness in advance for what he was going to do by bringing Stacy to meet his father.
