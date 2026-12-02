@@ -1614,4 +1614,24 @@ Chad began to move the big rocks away from the flow of water. Stacy saw this and
 
 "I move the largest rocks so that the water can flow and stay clean for the animals to drink. Water that stays in the same place becomes filthy and full of disease. The animals have to drink water from somewhere, and the cleaner I can make it for them, the better.
 
-"Chad, you are full of compassion for everyone. You care about everyone whether they are human or another animal, whether they are straight or gay, male or female.
+"Chad, you are full of compassion for everyone. You care about everyone whether they are human or another animal, whether they are straight or gay, male or female."
+
+"Yes I do. However, I can't save them from harm in either this life or the next. I often wonder what will happen to people like Adam. Children like him are told that God hates them. One group who calls themselves the Westboro Baptist Church go to events and hold signs that say things like "Fags Die, God Laughs". I don't think anyone who is so full of hate can be a Christian.
+
+"What about those who kill animals for food?", said Stacy.
+
+"I don't think you can love God while killing the innocent. I don't think that we need to eat animals nor do we need to have religious ritual sacrifices."
+
+"I agree with you, Chad. I don't know how to talk to others about it, but I think the Christian way is the Vegan way. I just don't know how to explain my viewpoint or what to do about the parts of the bible containing animal sacrifice. What is your opinion on the difficult verses."
+
+"I don't really know which parts of the Bible to believe either. Maybe I am just cherry picking the parts I like and ignoring the others. But I am inspired by Daniel and his friends who refused the king's meat and ate only vegetables. I also don't believe we were ever made to eat animals. God clearly said in the book of Genesis that the  plants were for humans and animals to eat. That is how it was in the Garden of Eden before there was any sin.
+
+## Genesis 1:29 
+
+---
+
+Genesis 1:29 Then God said, “I now give you every seed-bearing plant on the face of the entire earth and every tree that has fruit with seed in it. They will be yours for food. 30 And to all the animals of the earth, and to every bird of the air, and to all the creatures that move on the ground—everything that has living breath in it—I give every green plant for food.” It was so.
+
+---
+
+"I agree, Chad. The first humans ate only plants, but something clearly went wrong.
