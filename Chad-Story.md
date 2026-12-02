@@ -1634,4 +1634,22 @@ Genesis 1:29 Then God said, “I now give you every seed-bearing plant on the fa
 
 ---
 
-"I agree, Chad. The first humans ate only plants, but something clearly went wrong.
+"I agree, Chad. The first humans ate only plants, but something clearly went wrong in chapter 3 when Adam and Eve ate the fruit God told them not to", said Stacy.
+
+"I don't understand that part of the story at all. Why was the tree of the knowledge of good and evil there if humans were not supposed to eat it? A lot of context is missing from the story, but I would have liked to live in a world where we could just walk around naked and eat fruit from trees.", said Chad.
+
+"If you want to live the way God intended, we could first buy some apples and oranges and then take off our clothes and eat them," said Stacy.
+
+"Save it for the honeymoon Stacy!", said Chad.
+
+"I look forward to it, Chad. But when are are getting married?" said Stacy.
+
+"Stacy, are you joking or do you really want to marry me?"
+
+"I'm not joking. As long as I live I don't expect to find another man who loves everyone equally, including the animals and even the homosexuals. You have God's love in everything you do. I know you are not perfect, but you are as close to perfect as a human can get.
+
+"If you're that serious, there is one thing we should do, before our relationship goes any further," said Chad.
+
+"What did you have in mind?" asked Stacy.
+
+"Obviously, I have met your father, but it is time for you to meet my father!"
