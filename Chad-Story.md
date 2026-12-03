@@ -1664,7 +1664,7 @@ Genesis 1:29 Then God said, “I now give you every seed-bearing plant on the fa
 
 Stacy went home to pack, and Chad stayed at the river and prayed for wisdom and forgiveness. Forgiveness not for anything he had done, but forgiveness in advance for what he was going to do by bringing Stacy to meet his father.
 
-# Chapter 22: Old Testament Road Trip
+# Chapter 22: Saint Louis Road Trip
 
 Chad and Stacy were on the road to St. Louis to meet Chad's father. Stacy had some questions.
 
@@ -1686,13 +1686,36 @@ Chad and Stacy were on the road to St. Louis to meet Chad's father. Stacy had so
 
 "What about the rest of your family? Where did they go?" asked Stacy.
 
-"My parents divorced years ago. My mother, Sharon, is a musician and a gardener in California. My sister Charlotte is probably traveling somewhere, but I don't talk to her often. My dad is just the most local.
-
-
-# Chad Dad
+"My parents divorced years ago. My mother, Sharon, is a musician and a gardener in California. My sister Charlotte is probably traveling somewhere, but I don't talk to her often. My dad is just the most local. Look, we are here," said Chad.
 
 Chad knocked on the door to his father's house. His dad answered the door and looked surprised.
 
-"Hello dad. I wanted to surprise you. I brought my girlfriend Stacy all the way from Podunk?
+"Hello dad. I wanted to surprise you. I brought my girlfriend Stacy all the way from Podunk! Stacy, this is my dad, Solomon Isaac," said Chad.
 
-Shalom, my son. What have you been doing with yourself in Podunk? There is not much that town has to offer for a talented soccer player like you," said Solomon
+Shalom, my son. What have you been doing with yourself in Podunk? There is not much that town has to offer for a talented soccer player like you," said Solomon.
+
+"The town is quiet and I prefer nature. Besides, I still participate in all soccer games in Podunk and all the rival teams from other towns," said Chad.
+
+"You really should consider moving to St. Louis at some point. Bigger things and opportunities are here my boy," said Solomon.
+
+"Actually, I was hoping you could tell Stacy about St. Louis and why you moved here," said Chad.
+
+"Alright, I moved here ten years ago because Saint Louis is the oldest Soccer Capital of America. There is a long history of Soccer since the 1870s. It is also home to the largest Chess club in Missouri," said Solomon.
+
+"Do you play Soccer and Chess like Chad does?" said Stacy.
+
+"I taught him everything he knows about Soccer. I win tournaments at the Chess club because my mind is sharp, but I am too old to play soccer professionally anymore. I also moved here to be with my fellow Jews. St. Louis has the largest Jewish population in Missouri."
+
+"Chad, you never mentioned your family was Jewish," said Stacy.
+
+"It's really nothing special," said Chad.
+
+"Nothing special? Are you even serious about this girlfriend if you haven't told her anything about your heritage?" said Solomon.
+
+"I have a different heritage now. You wouldn't understand," said Chad.
+
+"We can discuss it over dinner. Are you hungry?" asked Solomon.
+
+"Probably not for what you are serving, but its okay. I brought my own food," said Chad.
+
+Solomon glared at Chad with suspicious eyes that Stacy usually saw on her own father's face when he did not approve of something about her. Chad and Stacy shared a glance that could be translated to: we are in for a rough conversation.
