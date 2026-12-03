@@ -1684,5 +1684,15 @@ Chad and Stacy were on the road to St. Louis to meet Chad's father. Stacy had so
 
 "Don't hold your breath, but we can discuss how we will handle our relatives. Just because we are a couple does not mean I expect to be friends with your dad, nor do I expect you to like my dad. But just meet him this one time and then decide what you think."
 
-"What about the rest of your family?
+"What about the rest of your family? Where did they go?" asked Stacy.
 
+"My parents divorced years ago. My mother, Sharon, is a musician and a gardener in California. My sister Charlotte is probably traveling somewhere, but I don't talk to her often. My dad is just the most local.
+
+
+# Chad Dad
+
+Chad knocked on the door to his father's house. His dad answered the door and looked surprised.
+
+"Hello dad. I wanted to surprise you. I brought my girlfriend Stacy all the way from Podunk?
+
+Shalom, my son. What have you been doing with yourself in Podunk? There is not much that town has to offer for a talented soccer player like you," said Solomon
