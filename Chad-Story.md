@@ -1670,11 +1670,11 @@ Chad and Stacy were on the road to St. Louis to meet Chad's father. Stacy had so
 
 "Chad, why does your dad live in St. Louis when you live in Podunk?" said Stacy.
 
-"He retired from trying to run the farm in Podunk. There were better economic opportunities for jobs in St. Louis. He left me the house and I visit him once or twice a year depending on how nice he is being at the time. You can ask him more about St. Louis when you meet him.
+"He retired from trying to run the farm in Podunk. There were better economic opportunities for jobs in St. Louis. He left me the house, and I visit him once or twice a year depending on how nice he is being at the time. You can ask him more about St. Louis when you meet him.
 
 "So, he's not nice very often?" said Stacy.
 
-"Well, I should warn you, he is not that different from your dad in terms of his tendency to judge people. He will probably ask you some tough questions. You can take comfort in knowing that I won't love you any less no matter what happens with my dad, but you may come to understand me better after this trip." said Chad.
+"Well, I should warn you, he is not that different from your dad in terms of his tendency to judge people. He will probably ask you some tough questions. You can take comfort in knowing that I won't love you any less no matter what happens with my dad, but you may come to understand me better after this trip," said Chad.
 
 "Now I am a little nervous. Are you sure this is a good idea?" asked Stacy.
 
@@ -1690,21 +1690,21 @@ Chad and Stacy were on the road to St. Louis to meet Chad's father. Stacy had so
 
 Chad knocked on the door to his father's house. His dad answered the door and looked surprised.
 
-"Hello dad. I wanted to surprise you. I brought my girlfriend Stacy all the way from Podunk! Stacy, this is my dad, Solomon Isaac," said Chad.
+"Hello, Dad. I wanted to surprise you. I brought my girlfriend Stacy all the way from Podunk! Stacy, this is my dad, Solomon Isaac," said Chad.
 
 Shalom, my son. What have you been doing with yourself in Podunk? There is not much that town has to offer for a talented soccer player like you," said Solomon.
 
-"The town is quiet and I prefer nature. Besides, I still participate in all soccer games in Podunk and all the rival teams from other towns," said Chad.
+"The town is quiet, and I prefer nature. Besides, I still participate in all soccer games in Podunk and all the rival teams from other towns," said Chad.
 
-"You really should consider moving to St. Louis at some point. Bigger things and opportunities are here my boy," said Solomon.
+"You really should consider moving to St. Louis at some point. Bigger things and opportunities are here, my boy," said Solomon.
 
 "Actually, I was hoping you could tell Stacy about St. Louis and why you moved here," said Chad.
 
 "Alright, I moved here ten years ago because Saint Louis is the oldest Soccer Capital of America. There is a long history of Soccer since the 1870s. It is also home to the largest Chess club in Missouri," said Solomon.
 
-"Do you play Soccer and Chess like Chad does?" said Stacy.
+"Do you play Soccer and Chess as Chad does?" said Stacy.
 
-"I taught him everything he knows about Soccer. I win tournaments at the Chess club because my mind is sharp, but I am too old to play soccer professionally anymore. I also moved here to be with my fellow Jews. St. Louis has the largest Jewish population in Missouri."
+"I taught him everything he knows about Soccer. I win tournaments at the Chess club because my mind is sharp, but I am too old to play Soccer professionally anymore. I also moved here to be with my fellow Jews. St. Louis has the largest Jewish population in Missouri."
 
 "Chad, you never mentioned your family was Jewish," said Stacy.
 
@@ -1716,6 +1716,6 @@ Shalom, my son. What have you been doing with yourself in Podunk? There is not m
 
 "We can discuss it over dinner. Are you hungry?" asked Solomon.
 
-"Probably not for what you are serving, but its okay. I brought my own food," said Chad.
+"Probably not for what you are serving, but it's okay. I brought my own food," said Chad.
 
-Solomon glared at Chad with suspicious eyes that Stacy usually saw on her own father's face when he did not approve of something about her. Chad and Stacy shared a glance that could be translated to: we are in for a rough conversation.
+Solomon glared at Chad with suspicious eyes that Stacy usually saw on her own father's face when he did not approve of something about her. Chad and Stacy shared a glance that could be translated as: we are in for a rough conversation.
