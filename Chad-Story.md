@@ -1663,3 +1663,26 @@ Genesis 1:29 Then God said, “I now give you every seed-bearing plant on the fa
 "Then go home and pack your things, because we are driving to St. Louis!" said Chad.
 
 Stacy went home to pack, and Chad stayed at the river and prayed for wisdom and forgiveness. Forgiveness not for anything he had done, but forgiveness in advance for what he was going to do by bringing Stacy to meet his father.
+
+# Chapter 22: Old Testament Road Trip
+
+Chad and Stacy were on the road to St. Louis to meet Chad's father. Stacy had some questions.
+
+"Chad, why does your dad live in St. Louis when you live in Podunk?" said Stacy.
+
+"He retired from trying to run the farm in Podunk. There were better economic opportunities for jobs in St. Louis. He left me the house and I visit him once or twice a year depending on how nice he is being at the time. You can ask him more about St. Louis when you meet him.
+
+"So, he's not nice very often?" said Stacy.
+
+"Well, I should warn you, he is not that different from your dad in terms of his tendency to judge people. He will probably ask you some tough questions. You can take comfort in knowing that I won't love you any less no matter what happens with my dad, but you may come to understand me better after this trip." said Chad.
+
+"Now I am a little nervous. Are you sure this is a good idea?" asked Stacy.
+
+"Good or bad, my curiosity will probably be the ruin of me. But the timing couldn't be better. I need a break from Podunk after what happened at church. By the way, did you mention to your dad that you were going to be gone for a few days?" said Chad.
+
+"No, not after the way he talked to you. I have no interest in talking with him until he at least apologizes to you," said Stacy.
+
+"Don't hold your breath, but we can discuss how we will handle our relatives. Just because we are a couple does not mean I expect to be friends with your dad, nor do I expect you to like my dad. But just meet him this one time and then decide what you think."
+
+"What about the rest of your family?
+
