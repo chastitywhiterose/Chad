@@ -1786,8 +1786,12 @@ Chad and Stacy got up to leave and walked toward the door until Solomon's spoke 
 
 Chad turned around, crying, and replied to his father.
 
-"Dad, if you believed God told you to end your cycle of violence and be a vegan, would you do it?"
+"Dad, if you believed God told you to end your cycle of violence towards animals and be a vegan, would you do it?"
 
 "If it was the will of God, then I would obey just as Abraham did," said Solomon.
 
-"Then you'll have to forgive me, father, because God made my heart and my heart tells me that killing the innocent is wrong. I could never kill another animal just as I could never kill a human. Maybe I am a bad Jew, and maybe I am a bad Christian too, but I can make a promise to you now. I will learn to be a better father than you ever were. I am not ashamed to be a descendant of Abraham, but I am ashamed to have you as my father.
+"Then you'll have to forgive me, father, because God made my heart and my heart tells me that killing the innocent is wrong. I could never kill another animal just as I could never kill a human. Maybe I am a bad Jew, and maybe I am a bad Christian too, but I can make a promise to you now. I will learn to be a better father than you ever were. I am not ashamed to be a descendant of Abraham, but I am ashamed to have you as my father,"
+
+"Then why did you even come here to visit?" asked Solomon.
+
+"Because it was a test to see if you had changed since we last spoke, but since you don't approve of me and Stacy. You will no longer see me, Stacy, or our children someday, but that's how it must be. Sometimes, for the greater good, sacrifices must be made.
