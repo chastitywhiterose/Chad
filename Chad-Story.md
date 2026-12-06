@@ -1719,3 +1719,27 @@ Shalom, my son. What have you been doing with yourself in Podunk? There is not m
 "Probably not for what you are serving, but it's okay. I brought my own food," said Chad.
 
 Solomon glared at Chad with suspicious eyes that Stacy usually saw on her own father's face when he did not approve of something about her. Chad and Stacy shared a glance that could be translated as: we are in for a rough conversation.
+
+# Chapter 23: Sacrifice for the Greater Good
+
+Solomon invited Chad and Stacy inside and they say down at the dinner table. Solomon brought out his cooked mutton. Chad opened his suitcase and pulled out a box of green grapes, a loaf of bread, and two packages of tofu.
+
+"Stacy, we can share the grapes and I have tofu for us both too," said Chad.
+
+"What the heck is tofu?" asked Solomon.
+
+"It is the most popular meat alternative for vegetarians and vegans. It was invented by the chinese two thousand years ago. It is made from fermented soybeans and compressed into convenient blocks to be cut and used for any purpose.
+
+"Why would you need a meat alternative? I took you hunting and fishing all the time as a kid and you at meat then", said Solomon.
+
+"That's the thing, dad, I am not a child anymore, and I made a promise not to kill any animals any more. I don't feel right about it and I see no difference between eating animals and eating humans," said Chad.
+
+"That IS the difference, son. We are human and God gave us dominion over the animals. We can eat them as we please. Besides, why go to the store and pay for something when you can go out in the woods and kill it yourself," said Solomon.
+
+"Don't ruin my appetite, father. Killing is not only wrong, it is also extremely gross. I hated cleaning fish and draining the blood of all the animals you shot. Besides, I bet you paid for that sheep you are eating," said Chad.
+
+"Of course I did. Missouri isn't full of wild sheep like it is deer. Sometimes it is nice to have someone do the work for you. I can share some of it with you if you want," said Solomon.
+
+"You are not listening, father. I don't murder animals. It is a violation of the ten commandments given to Moses in the Torah.
+
+Tanakh
