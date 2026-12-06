@@ -1761,5 +1761,11 @@ Solomon invited Chad and Stacy inside and they say down at the dinner table. Sol
 
 "Humor me, Chad. Do you think the founding patriarchs were crazy or evil?" said Solomon.
 
-"Abraham clearly had his moments. He believed that God told him to go to the mountain in the land of Moriah and offer his son Isaac as a burnt sacrifice. If he had been sane, he would know that God could not command him to do this. God had already promised Abraham that his descendants
+"Abraham clearly had his moments. In Genesis 22, Abraham believed that God told him to go to a mountain in the land of Moriah and offer his son Isaac as a burnt sacrifice. If he had been sane, he would know that God could not command him to do this. God had already promised Abraham that his descendants would be as numerous as the dust of the earth and the stars in the sky. Why would God perform a miracle to give Abraham and Sarah a son in their old age only to later tell him to kill his son on a mountain," said Chad.
+
+"Look, Chad. When God tells you to do something, you don't question why, you must obey no matter the consequences. That is why Abraham was a great man. He obeyed what he thought was God's voice. Even if he were mistaken, his obedience is commendable," said Solomon.
+
+"So you believe he could have been wrong about God's command?" said Chad.
+
+"It is a possibility, but even the 
 
