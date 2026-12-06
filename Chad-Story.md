@@ -1757,7 +1757,9 @@ Solomon invited Chad and Stacy inside and they say down at the dinner table. Sol
 "If you think the Tanakh is just the made of words of men, then why bother avoiding murder because of the sixth commandment? What do you even believe anymore?" said Solomon.
 
 
-"I have found something more dependable to believe in. I am a Christian and I believe Jesus was the final sacrifice to end all sacrifice. We don't need to torture ourselves feeling bad about our sins nor to we need to hurt animals. I also never said that everything was just made up by the authors of the Tanakh, but they were clearly flawed humans with their own agenda. Sometimes they were evil and sometimes just crazy," said Chad.
+"I have found something more dependable to believe in. I am a Christian and I believe Jesus was the final sacrifice to end all sacrifice. We don't need to torture ourselves feeling bad about our sins nor to we need to hurt animals. I also never said that everything was just made up by the authors of the Tanakh, but they were clearly flawed humans with their own agenda. Sometimes they were evil but more often just crazy," said Chad.
 
+"Humor me, Chad. Do you think the founding patriarchs were crazy or evil?" said Solomon.
 
+"Abraham clearly had his moments. He believed that God told him to go to the mountain in the land of Moriah and offer his son Isaac as a burnt sacrifice. If he had been sane, he would know that God could not command him to do this. God had already promised Abraham that his descendants
 
