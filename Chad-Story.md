@@ -1722,59 +1722,59 @@ Solomon glared at Chad with suspicious eyes that Stacy usually saw on her own fa
 
 # Chapter 23: Sacrifice for the Greater Good
 
-Solomon invited Chad and Stacy inside and they say down at the dinner table. Solomon brought out his cooked mutton. Chad opened his suitcase and pulled out a box of green grapes, a loaf of bread, and two packages of tofu.
+Solomon invited Chad and Stacy inside, and they sat down at the dinner table. Solomon brought out his cooked mutton. Chad opened his suitcase and pulled out a box of green grapes, a loaf of bread, and two packages of tofu.
 
-"Stacy, we can share the grapes and I have tofu for us both too," said Chad.
+"Stacy, we can share the grapes, and I have tofu for us both too," said Chad.
 
 "What the heck is tofu?" asked Solomon.
 
-"It is the most popular meat alternative for vegetarians and vegans. It was invented by the chinese two thousand years ago. It is made from fermented soybeans and compressed into convenient blocks to be cut and used for any purpose.
+"It is the most popular meat alternative for vegetarians and vegans. It was invented by the Chinese two thousand years ago. It is made from fermented soybeans and compressed into convenient blocks to be cut and used for any purpose.
 
-"Why would you need a meat alternative? I took you hunting and fishing all the time as a kid and you at meat then", said Solomon.
+"Why would you need a meat alternative? I took you hunting and fishing all the time as a kid, and you ate meat then", said Solomon.
 
-"That's the thing, dad, I am not a child anymore, and I made a promise not to kill any animals any more. I don't feel right about it and I see no difference between eating animals and eating humans," said Chad.
+"That's the thing, Dad, I am not a child anymore, and I made a promise not to kill any animals anymore. I don't feel right about it, and I see no difference between eating animals and eating humans," said Chad.
 
-"That IS the difference, son. We are human and God gave us dominion over the animals. We can eat them as we please. Besides, why go to the store and pay for something when you can go out in the woods and kill it yourself," said Solomon.
+"That IS the difference, son. We are human, and God gave us dominion over the animals. We can eat them as we please. Besides, why go to the store and pay for something when you can go out in the woods and kill it yourself," said Solomon.
 
-"Don't ruin my appetite, father. Killing is not only wrong, it is also extremely gross. I hated cleaning fish and draining the blood of all the animals you shot. Besides, I bet you paid for that sheep you are eating," said Chad.
+"Don't ruin my appetite, father. Killing is not only wrong, but it is also extremely gross. I hated cleaning fish and draining the blood of all the animals you shot. Besides, I bet you paid for that sheep you are eating," said Chad.
 
 "Of course I did. Missouri isn't full of wild sheep like it is deer. Sometimes it is nice to have someone do the work for you. I can share some of it with you if you want," said Solomon.
 
-"You are not listening, father. I don't murder animals. It is a violation of sixth commandment given to Moses in the Torah," said Chad.
+"You are not listening, father. I don't murder animals. It is a violation of the sixth commandment given to Moses in the Torah," said Chad.
 
 "What is the Torah?" asked Stacy.
 
-"The Torah is the first five books of the Tanakh, which is the same was what Christians call the Old Testament," said Chad.
+"The Torah is the first five books of the Tanakh, which is the same as what Christians call the Old Testament," said Chad.
 
 "The commandment only applies to unlawful killing of a human being. It has nothing to do with animals," said Solomon.
 
-"It is all the same to me. Intentional killing someone is wrong whether or not they look like us, have 2 legs or 4 legs. I won't take part in murder of any species, race, or other group of innocent lives," Said Chad.
+"It is all the same to me. Intentional killing of someone is wrong whether or not they look like us, have 2 legs or 4 legs. I won't take part in murder of any species, race, or other group of innocent lives," Said Chad.
 
-"Suit yourself, Chad, but be aware that you are cherry picking. God commanded us to sacrifice animals many times in Torah and to kill people of other nations throughout the Tanakh," said Solomon.
+"Suit yourself, Chad, but be aware that you are cherry-picking. God commanded us to sacrifice animals many times in Torah and to kill people of other nations throughout the Tanakh," said Solomon.
 
 "But do you really think those were the words of God, or men like you who wanted to kill? Imagine how easy it would be for them to do what they wanted to do and then blame it on God."
 
-"If you think the Tanakh is just the made of words of men, then why bother avoiding murder because of the sixth commandment? What do you even believe anymore?" said Solomon.
+"If you think the Tanakh is just made up of words of men, then why bother avoiding murder because of the sixth commandment? What do you even believe anymore?" said Solomon.
 
-"I have found something more dependable to believe in. I am a Christian and I believe Jesus was the final sacrifice to end all sacrifice. We don't need to torture ourselves feeling bad about our sins nor to we need to hurt animals. I also never said that everything was just made up by the authors of the Tanakh, but they were clearly flawed humans with their own agenda. Sometimes they were evil but more often just crazy," said Chad.
+"I have found something more dependable to believe in. I am a Christian, and I believe Jesus was the final sacrifice to end all sacrifice. We don't need to torture ourselves feeling bad about our sins, nor do we need to hurt animals. I also never said that everything was just made up by the authors of the Tanakh, but they were clearly flawed humans with their own agenda. Sometimes they were evil but more often just crazy," said Chad.
 
 "Humor me, Chad. Do you think the founding patriarchs were crazy or evil?" said Solomon.
 
-"Abraham clearly had his moments. In Genesis 22, Abraham believed that God told him to go to a mountain in the land of Moriah and offer his son Isaac as a burnt sacrifice. If he had been sane, he would know that God could not command him to do this. God had already promised Abraham that his descendants would be as numerous as the dust of the earth and the stars in the sky. Why would God perform a miracle to give Abraham and Sarah a son in their old age only to later tell him to kill his son on a mountain," said Chad.
+"Abraham clearly had his moments. In Genesis 22, Abraham believed that God told him to go to a mountain in the land of Moriah and offer his son Isaac as a burnt sacrifice. If he had been sane, he would have known that God could not command him to do this. God had already promised Abraham that his descendants would be as numerous as the dust of the earth and the stars in the sky. Why would God perform a miracle to give Abraham and Sarah a son in their old age only to tell him later to kill his son on a mountain?" said Chad.
 
-"Look, Chad. When God tells you to do something, you don't question why, you must obey no matter the consequences. That is why Abraham was a great man. He obeyed what he thought was God's voice. Even if he were mistaken, his obedience is commendable," said Solomon.
+"Look, Chad. When God tells you to do something, you don't question why; you must obey no matter the consequences. That is why Abraham was a great man. He obeyed what he thought was God's voice. Even if he were mistaken, his obedience is commendable," said Solomon.
 
 "So you believe he could have been wrong about God's command?" said Chad.
 
-"It suppose it is a possibility, but even the text says God was testing Abraham. God sent the angel to stop Abraham before he killed his son with the knife, and then he provided a ram to be used for the sacrifice," said Solomon.
+"I suppose it is a possibility, but even the text says God was testing Abraham. God sent the angel to stop Abraham before he killed his son with the knife, and then he provided a ram to be used for the sacrifice," said Solomon.
 
-"But why did the ram have to die? The ram did nothing wrong and it is just as bad to kill it as it would have been to kill Isaac!" said Chad.
+"But why did the ram have to die? The ram did nothing wrong, and it is just as bad to kill it as it would have been to kill Isaac!" said Chad.
 
-"Don't tell me you're one of those overly sensitive bleeding heart liberals. I raised you to be a real man who accepts death as a part of life. Sometimes, for the greater good, sacrifices must be made," said Solomon.
+"Don't tell me you're one of those overly sensitive bleeding-heart liberals. I raised you to be a real man who accepts death as a part of life. Sometimes, for the greater good, sacrifices must be made," said Solomon.
 
 "Tell me, if God told you to burn me as a sacrifice, would you do it?" said Chad.
 
-"In a heartbeat, son, and it wouldn't be much of a sacrifice. You're a disappointment as a son and a disgrace to our people. You hardly talk to me, you get some strange new religion, and then you pick up some random ugly girlfriend and she doesn't even know what the Torah is!" said Solomon.
+"In a heartbeat, son, and it wouldn't be much of a sacrifice. You're a disappointment as a son and a disgrace to our people. You hardly talk to me, you get some strange new religion, and then you pick up some random ugly girlfriend, and she doesn't even know what the Torah is!" said Solomon.
 
 "Excuse me, I am right here!" said Stacy.
 
@@ -1788,11 +1788,10 @@ Chad turned around, crying, and replied to his father.
 
 "Dad, if you believed God told you to end your cycle of violence towards animals and be a vegan, would you do it?"
 
-"If it was the will of God, then I would obey just as Abraham did," said Solomon.
+"If it were the will of God, then I would obey just as Abraham did," said Solomon.
 
-"Then you'll have to forgive me, father, because God made my heart and my heart tells me that killing the innocent is wrong. I could never kill another animal just as I could never kill a human. Maybe I am a bad Jew, and maybe I am a bad Christian too, but I can make a promise to you now. I will learn to be a better father than you ever were. I am not ashamed to be a descendant of Abraham, but I am ashamed to have you as my father,"
+"Then you'll have to forgive me, father, because God made my heart and my heart tells me that killing the innocent is wrong. I could never kill another animal just as I could never kill a human. Maybe I am a bad Jew, and maybe I am a bad Christian too, but I can make a promise to you now. I will learn to be a better father than you ever were. I am not ashamed to be a descendant of Abraham, but I am ashamed to have you as my father," said Chad.
 
 "Then why did you even come here to visit?" asked Solomon.
 
-"Because it was a test to see if you had changed since we last spoke. I also thought that you should at least meet my future wife and maybe you would get along. but since you don't approve of me and Stacy. You will no longer see me, Stacy, or our children someday, but that's how it must be. Sometimes, for the greater good, sacrifices must be made.
-
+"Because it was a test to see if you had changed since we last spoke. I also thought that you should at least meet my future wife, and maybe you would get along. But since you don't approve of Stacy and me. You will no longer see me, Stacy, or our children someday, but that's how it must be. Sometimes, for the greater good, sacrifices must be made.
