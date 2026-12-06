@@ -1740,6 +1740,24 @@ Solomon invited Chad and Stacy inside and they say down at the dinner table. Sol
 
 "Of course I did. Missouri isn't full of wild sheep like it is deer. Sometimes it is nice to have someone do the work for you. I can share some of it with you if you want," said Solomon.
 
-"You are not listening, father. I don't murder animals. It is a violation of the ten commandments given to Moses in the Torah.
+"You are not listening, father. I don't murder animals. It is a violation of sixth commandment given to Moses in the Torah," said Chad.
 
-Tanakh
+"What is the Torah?" asked Stacy.
+
+"The Torah is the first five books of the [Tanakh](https://www.sefaria.org/texts/Tanakh), which is the same was what Christians call the Old Testament," said Chad.
+
+"The commandment only applies to unlawful killing of a human being. It has nothing to do with animals," said Solomon.
+
+"It is all the same to me. Intentional killing someone is wrong whether they have 2 legs or 4 legs. I won't take part in it,"
+
+"Suit yourself, Chad, but be aware that you are cherry picking. God commanded us to sacrifice animals many times in Torah and to kill people of other nations throughout the Tanakh," said Solomon.
+
+"But do you really think those were the words of God, or men like you who wanted to kill? Imagine how easy it would be for them to do what they wanted to do and then blame it on God."
+
+"If you think the Tanakh is just the made of words of men, then why bother avoiding murder because of the sixth commandment? What do you even believe anymore?" said Solomon.
+
+
+"I have found something more dependable to believe in. I am a Christian and I believe Jesus was the final sacrifice to end all sacrifice. We don't need to torture ourselves feeling bad about our sins nor to we need to hurt animals. I also never said that everything was just made up by the authors of the Tanakh, but they were clearly flawed humans with their own agenda. Sometimes they were evil and sometimes just crazy," said Chad.
+
+
+
