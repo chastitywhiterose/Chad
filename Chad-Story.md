@@ -1756,7 +1756,6 @@ Solomon invited Chad and Stacy inside and they say down at the dinner table. Sol
 
 "If you think the Tanakh is just the made of words of men, then why bother avoiding murder because of the sixth commandment? What do you even believe anymore?" said Solomon.
 
-
 "I have found something more dependable to believe in. I am a Christian and I believe Jesus was the final sacrifice to end all sacrifice. We don't need to torture ourselves feeling bad about our sins nor to we need to hurt animals. I also never said that everything was just made up by the authors of the Tanakh, but they were clearly flawed humans with their own agenda. Sometimes they were evil but more often just crazy," said Chad.
 
 "Humor me, Chad. Do you think the founding patriarchs were crazy or evil?" said Solomon.
@@ -1775,5 +1774,20 @@ Solomon invited Chad and Stacy inside and they say down at the dinner table. Sol
 
 "Tell me, if God told you to burn me as a sacrifice, would you do it?" said Chad.
 
-"In a heartbeat, son, and it wouldn't be much of a sacrifice. You're a disappointment as my son and a disgrace to our people. You hardly talk to me, you get some strange new religion, and then you bring a 
+"In a heartbeat, son, and it wouldn't be much of a sacrifice. You're a disappointment as a son and a disgrace to our people. You hardly talk to me, you get some strange new religion, and then you pick up some random ugly girlfriend and she doesn't even know what the Torah is!" said Solomon.
 
+"Excuse me, I am right here!" said Stacy.
+
+"Stacy, I am sorry I brought you here. There is no reasoning with this guy. Let's get out of here," said Chad.
+
+Chad and Stacy got up to leave and walked toward the door until Solomon's spoke another insult to Chad that stopped him in his tracks.
+
+"So you're just going to run away like you always do? You don't even know who you are or what you believe. You might as well be a sissy and marry your gentile girlfriend because you're the worst Jew I have ever seen," said Solomon.
+
+Chad turned around, crying, and replied to his father.
+
+"Dad, if you believed God told you to end your cycle of violence and be a vegan, would you do it?"
+
+"If it was the will of God, then I would obey just as Abraham did," said Solomon.
+
+"Then you'll have to forgive me, father, because God made my heart and my heart tells me that killing the innocent is wrong. I could never kill another animal just as I could never kill a human. Maybe I am a bad Jew, and maybe I am a bad Christian too, but I can make a promise to you now. I will learn to be a better father than you ever were. I am not ashamed to be a descendant of Abraham, but I am ashamed to have you as my father.
