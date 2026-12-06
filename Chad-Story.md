@@ -1767,5 +1767,13 @@ Solomon invited Chad and Stacy inside and they say down at the dinner table. Sol
 
 "So you believe he could have been wrong about God's command?" said Chad.
 
-"It is a possibility, but even the 
+"It suppose it is a possibility, but even the text says God was testing Abraham. God sent the angel to stop Abraham before he killed his son with the knife, and then he provided a ram to be used for the sacrifice," said Solomon.
+
+"But why did the ram have to die? The ram did nothing wrong and it is just as bad to kill it as it would have been to kill Isaac!" said Chad.
+
+"Don't tell me you're one of those overly sensitive bleeding heart liberals. I raised you to be a real man who accepts death as a part of life. Sometimes, for the greater good, sacrifices must be made," said Solomon.
+
+"Tell me, if God told you to burn me as a sacrifice, would you do it?" said Chad.
+
+"In a heartbeat, son, and it wouldn't be much of a sacrifice. You're a disappointment as my son and a disgrace to our people. You hardly talk to me, you get some strange new religion, and then you bring a 
 
