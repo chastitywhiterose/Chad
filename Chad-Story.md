@@ -1744,11 +1744,11 @@ Solomon invited Chad and Stacy inside and they say down at the dinner table. Sol
 
 "What is the Torah?" asked Stacy.
 
-"The Torah is the first five books of the [Tanakh](https://www.sefaria.org/texts/Tanakh), which is the same was what Christians call the Old Testament," said Chad.
+"The Torah is the first five books of the Tanakh, which is the same was what Christians call the Old Testament," said Chad.
 
 "The commandment only applies to unlawful killing of a human being. It has nothing to do with animals," said Solomon.
 
-"It is all the same to me. Intentional killing someone is wrong whether they have 2 legs or 4 legs. I won't take part in it,"
+"It is all the same to me. Intentional killing someone is wrong whether or not they look like us, have 2 legs or 4 legs. I won't take part in murder of any species, race, or other group of innocent lives," Said Chad.
 
 "Suit yourself, Chad, but be aware that you are cherry picking. God commanded us to sacrifice animals many times in Torah and to kill people of other nations throughout the Tanakh," said Solomon.
 
@@ -1794,4 +1794,5 @@ Chad turned around, crying, and replied to his father.
 
 "Then why did you even come here to visit?" asked Solomon.
 
-"Because it was a test to see if you had changed since we last spoke, but since you don't approve of me and Stacy. You will no longer see me, Stacy, or our children someday, but that's how it must be. Sometimes, for the greater good, sacrifices must be made.
+"Because it was a test to see if you had changed since we last spoke. I also thought that you should at least meet my future wife and maybe you would get along. but since you don't approve of me and Stacy. You will no longer see me, Stacy, or our children someday, but that's how it must be. Sometimes, for the greater good, sacrifices must be made.
+
