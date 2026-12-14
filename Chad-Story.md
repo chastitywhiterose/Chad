@@ -202,7 +202,6 @@ tight-knit community.
 
 Matt was actually more surprised that Chad was a virgin. It was unheard of for a man of his age to have never had sex with anyone. Of course, it was against the teachings of the church for anyone to have sex outside of marriage, but it still happened all the time, and so Matt had falsely assumed Chad was like the rest.
 
-
 If anything was clear, it was that Chad really was not like the other guys. He looked like a man. Chad had the best success and reputation in town, but his heart was kind. That day, Matt learned that he could talk
 to Chad about anything.
 
@@ -1805,4 +1804,46 @@ Chad and Stacy left Solomon's house and started driving back to Podunk. For some
 
 "Not at all. I expected he would probably not be a fan of yours, but I didn't expect him to be so rude that he ignored you and insulted you as if you were not even there. I expected him to at least get to know you, but then again, he never did have much respect for women,  whether Jew or Gentile," said Chad.
 
-"Speaking of which, why did you never mention that you
+"Speaking of which, why did you never mention that you were Jewish?" asked Stacy.
+
+"Because I am not. Just because my ancestors followed the religion doesn't mean I have chosen it for myself. As you can tell from my conversation with my father, I still have major problems with the animal sacrifice aspect practiced by the ancient Israelites. However, the sacrifice of Isaac was always particularly traumatic. Whether a human or other animal was killed in a ritual makes no difference. I want no part of it," said Chad.
+
+"How did you become a Christian after being raised as a Jew?" asked Stacy.
+
+"After my family moved to Podunk, I was frequently invited to church and heard people talk about Jesus. Not knowing much at the time, I thought Jesus was a pretty good guy who taught people how to love their neighbor as themselves and healed them," said Chad.
+
+"But did you believe Jesus was only a good man or did you come to see him as God too?" asked Stacy.
+
+"Just like Nicodemus, I believed that the miracles Jesus did were enough evidence that Jesus was at the least, a great prophet, and at most, God in human form," said Chad.
+
+## Nicodemus and Jesus
+
+---
+
+***John 3:1 Now a certain man, a Pharisee named Nicodemus, who was a member of the Jewish ruling council, 2 came to Jesus at night and said to him, “Rabbi, we know that you are a teacher who has come from God. For no one could perform the miraculous signs that you do unless God is with him.” 3 Jesus replied, “I tell you the solemn truth, unless a person is born from above, he cannot see the kingdom of God.” 4 Nicodemus said to him, “How can a man be born when he is old? He cannot enter his mother’s womb and be born a second time, can he?”***
+
+***5 Jesus answered, “I tell you the solemn truth, unless a person is born of water and spirit, he cannot enter the kingdom of God. 6 What is born of the flesh is flesh, and what is born of the Spirit is spirit. 7 Do not be amazed that I said to you, ‘You must all be born from above.’ 8 The wind blows wherever it will, and you hear the sound it makes, but do not know where it comes from and where it is going. So it is with everyone who is born of the Spirit.”***
+
+---
+
+"Chad, in your opinion, what is the difference between the sacrifice of Jesus on the cross and the sacrifice of humans or animals in the old testament?" asked Stacy
+
+"The difference is that the animals never had a say in the matter. Also, if Abraham had actually sacrificed Isaac, he probably would not be a willing participant. But in the case of Jesus, it is clear from reading the gospels in the New Testament that Jesus told his disciples he was going to die but that he would also rise from the dead in three days?"
+
+"So you find it acceptable because Jesus agreed to it?" asked Stacy.
+
+"No, I still don't find it acceptable, but it was Jesus' decision to do with his life what he wanted. He didn't have to even come to earth and be born as a human baby. The fact that he chose to come here at all makes him the most interesting character I have ever read about," said Chad.
+
+"I agree, but I have never heard you talk about Jesus like that," said Stacy.
+
+"That is because I am still figuring out what it all means. A person doesn't just become a follower or believer of a religion in one day. I still don't feel like I know enough to explain it to other people very well, especially not my father," said Chad.
+
+"Chad, what is the real reason you took me to visit your father?" said Stacy.
+
+"Because I wanted you to understand that just because I am popular and respected in Podunk, I know what it is like to have a father who does not respect my decisions or treat me like an equal person, even if I am an adult and might have something to teach them too," said Chad.
+
+"We certainly have that in common!" said Stacy.
+
+"I just wanted you to know the real me. I may seem confident when it comes to Soccer, Chess, or caring for animals, but to my father, I am still nothing and am just the scared little boy I was years ago. I was too afraid to tell him how I really felt about him killing animals. I also meant what I said back there. If I have kids, I don't want them around my dad because he will teach them nothing but prejudice and violence. I don't want to be the kind of person who kills someone for looking different than me, or rejects them for not being of the same religion as me. I want to respect everyone as much as I can," said Chad.
+
+"I feel the same way about my dad. He certainly made it clear that you and your friends were not welcome at church," said Stacy.
