@@ -28,9 +28,10 @@ The conversation went like this:
 
 "Thanks, Chad! By the way, what did you think about the sermon on Sunday?" said Matthew.
 
-"Can you remind me what it was? I wasn't paying any attention. I just go so my dad doesn't say I am not a Christian," said Chad.
+"Can you remind me what it was? I wasn't paying much attention," said Chad.
 
 "I remember it. Pastor Mark was reading from Romans chapter 1," said Luke.
+
 "That's right, it was about idolatry. People created things that they worshipped instead of God, who created those things," said John.
 
 "I don't remember that part at all. I was talking about verses 24 to 27, where it says God gave people over to their sexual desires. What do you guys think that was about?" said Matthew.
@@ -1795,3 +1796,13 @@ Chad turned around, crying, and replied to his father.
 "Then why did you even come here to visit?" asked Solomon.
 
 "Because it was a test to see if you had changed since we last spoke. I also thought that you should at least meet my future wife, and maybe you would get along. But since you don't approve of Stacy and me. You will no longer see me, Stacy, or our children someday, but that's how it must be. Sometimes, for the greater good, sacrifices must be made.
+
+# Chapter 24: The Road Home
+
+Chad and Stacy left Solomon's house and started driving back to Podunk. For some time, neither of them spoke. Finally, Stacy broke the silence with a question.
+
+"Chad, did this visit with your father go as you expected?" asked Stacy.
+
+"Not at all. I expected he would probably not be a fan of yours, but I didn't expect him to be so rude that he ignored you and insulted you as if you were not even there. I expected him to at least get to know you, but then again, he never did have much respect for women,  whether Jew or Gentile," said Chad.
+
+"Speaking of which, why did you never mention that you
