@@ -1796,7 +1796,7 @@ Chad turned around, crying, and replied to his father.
 
 "Because it was a test to see if you had changed since we last spoke. I also thought that you should at least meet my future wife, and maybe you would get along. But since you don't approve of Stacy and me. You will no longer see me, Stacy, or our children someday, but that's how it must be. Sometimes, for the greater good, sacrifices must be made.
 
-# Chapter 24: The Road Home
+# Chapter 24: The Road Back Home
 
 Chad and Stacy left Solomon's house and started driving back to Podunk. For some time, neither of them spoke. Finally, Stacy broke the silence with a question.
 
@@ -1820,19 +1820,19 @@ Chad and Stacy left Solomon's house and started driving back to Podunk. For some
 
 ---
 
-***John 3:1 Now a certain man, a Pharisee named Nicodemus, who was a member of the Jewish ruling council, 2 came to Jesus at night and said to him, “Rabbi, we know that you are a teacher who has come from God. For no one could perform the miraculous signs that you do unless God is with him.” 3 Jesus replied, “I tell you the solemn truth, unless a person is born from above, he cannot see the kingdom of God.” 4 Nicodemus said to him, “How can a man be born when he is old? He cannot enter his mother’s womb and be born a second time, can he?”***
+***John 3:1 Now a certain man, a Pharisee named Nicodemus, who was a member of the Jewish ruling council, 2 came to Jesus at night and said to him, "Rabbi, we know that you are a teacher who has come from God. For no one could perform the miraculous signs that you do unless God is with him." 3 Jesus replied, "I tell you the solemn truth, unless a person is born from above, he cannot see the kingdom of God." 4 Nicodemus said to him, "How can a man be born when he is old? He cannot enter his mother's womb and be born a second time, can he?" ***
 
-***5 Jesus answered, “I tell you the solemn truth, unless a person is born of water and spirit, he cannot enter the kingdom of God. 6 What is born of the flesh is flesh, and what is born of the Spirit is spirit. 7 Do not be amazed that I said to you, ‘You must all be born from above.’ 8 The wind blows wherever it will, and you hear the sound it makes, but do not know where it comes from and where it is going. So it is with everyone who is born of the Spirit.”***
+***5 Jesus answered, "I tell you the solemn truth, unless a person is born of water and spirit, he cannot enter the kingdom of God. 6 What is born of the flesh is flesh, and what is born of the Spirit is spirit. 7 Do not be amazed that I said to you, 'You must all be born from above.' 8 The wind blows wherever it will, and you hear the sound it makes, but do not know where it comes from and where it is going. So it is with everyone who is born of the Spirit." ***
 
 ---
 
-"Chad, in your opinion, what is the difference between the sacrifice of Jesus on the cross and the sacrifice of humans or animals in the old testament?" asked Stacy
+"Chad, in your opinion, what is the difference between the sacrifice of Jesus on the cross and the sacrifice of humans or animals in the Old Testament?" asked Stacy
 
 "The difference is that the animals never had a say in the matter. Also, if Abraham had actually sacrificed Isaac, he probably would not be a willing participant. But in the case of Jesus, it is clear from reading the gospels in the New Testament that Jesus told his disciples he was going to die but that he would also rise from the dead in three days?"
 
 "So you find it acceptable because Jesus agreed to it?" asked Stacy.
 
-"No, I still don't find it acceptable, but it was Jesus' decision to do with his life what he wanted. He didn't have to even come to earth and be born as a human baby. The fact that he chose to come here at all makes him the most interesting character I have ever read about," said Chad.
+"No, I still don't find it acceptable, but Jesus decided to do with his life what he wanted. He didn't have to even come to earth and be born as a human baby. The fact that he chose to come here at all makes him the most interesting character I have ever read about," said Chad.
 
 "I agree, but I have never heard you talk about Jesus like that," said Stacy.
 
@@ -1854,10 +1854,14 @@ Chad and Stacy left Solomon's house and started driving back to Podunk. For some
 
 "How does that work?" asked Chad.
 
-"There are people who call themselves Messianic Jews. They believe Jesus is the Messiah who was prophesied since the old testament. You could teach your children the history of your people but you could also teach them about Jesus just as you did the children at church," said  Stacy.
+"There are people who call themselves Messianic Jews. They believe Jesus is the Messiah who was prophesied in the Old Testament. You could teach your children the history of your people, but you could also teach them about Jesus just as you did the children at church," said  Stacy.
 
 "You know what, Stacy, I really like that idea, but is that what you want?" said Chad.
 
-"I will tell you what I want, Chad. I want to see a world where people are not so afraid of people different than them. We could all do better by learning a little bit of the religions and cultures of different people around us. If we get married and have children, I only want those children to be more tolerant than our fathers are.
+"I will tell you what I want, Chad. I want to see a world where people are not so afraid of people different than them. We could all do better by learning a little bit about the religions and cultures of different people around us. If we get married and have children, I only want those children to be more tolerant than our fathers are," said Stacy.
 
+"I think we can manage that easily, but Stacy, why are you so sure I am the one you want to raise kids with?" said Chad.
 
+"Because you have spent your life proving yourself to be a better man than your father was. I respect you for who you have chosen to be, not because of who your ancestors were," said Stacy.
+
+"We still have quite some time before we are home. We might as well talk about our plans. How do you feel about circumcision?
