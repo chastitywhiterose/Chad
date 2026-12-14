@@ -1847,3 +1847,17 @@ Chad and Stacy left Solomon's house and started driving back to Podunk. For some
 "I just wanted you to know the real me. I may seem confident when it comes to Soccer, Chess, or caring for animals, but to my father, I am still nothing and am just the scared little boy I was years ago. I was too afraid to tell him how I really felt about him killing animals. I also meant what I said back there. If I have kids, I don't want them around my dad because he will teach them nothing but prejudice and violence. I don't want to be the kind of person who kills someone for looking different than me, or rejects them for not being of the same religion as me. I want to respect everyone as much as I can," said Chad.
 
 "I feel the same way about my dad. He certainly made it clear that you and your friends were not welcome at church," said Stacy.
+
+"That is his problem. I don't ever need to step into a church building again in my life. God owns the whole world and is with us everywhere. Nobody has a monopoly on God or has the right to say who God loves or hates," said Chad.
+
+"We could raise our future kids with both religions, Chad," said Stacy.
+
+"How does that work?" asked Chad.
+
+"There are people who call themselves Messianic Jews. They believe Jesus is the Messiah who was prophesied since the old testament. You could teach your children the history of your people but you could also teach them about Jesus just as you did the children at church," said  Stacy.
+
+"You know what, Stacy, I really like that idea, but is that what you want?" said Chad.
+
+"I will tell you what I want, Chad. I want to see a world where people are not so afraid of people different than them. We could all do better by learning a little bit of the religions and cultures of different people around us. If we get married and have children, I only want those children to be more tolerant than our fathers are.
+
+
