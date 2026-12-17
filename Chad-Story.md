@@ -1898,4 +1898,16 @@ Chad and Stacy left Solomon's house and started driving back to Podunk. For some
 
 "Then we agree that nobody will have sex with slaves or circumcise babies because they cannot make a choice for themselves?"
 
-"Correct. And if we have a boy who later decides in his life that he wants to identify as a Jew and everything that goes with it, including circumcision, I will pay to have it done in a safe medical environment.
+"Correct. And if we have a boy who later decides in his life that he wants to identify as a Jew and everything that goes with it, including circumcision, I will pay to have it done in a safe medical environment," said Chad.
+
+"I think that makes a lot of sense, but does circumcision have any meaning for a Christian?" asked Stacy?
+
+"I generally agree with what Paul said in 1 Corinthians chapter 7 about circumcision. It is not circumcision itself that matters but keeping God's commandments that counts. Nobody should feel the need to be circumcised unless God is specifically telling him that it is important."
+
+---
+
+1 Corinthians 7:17 Nevertheless, as the Lord has assigned to each one, as God has called each person, so must he live. I give this sort of direction in all the churches. 18 Was anyone called after he had been circumcised? He should not try to undo his circumcision. Was anyone called who is uncircumcised? He should not get circumcised. 19 Circumcision is nothing and uncircumcision is nothing. Instead, keeping God’s commandments is what counts. 20 Let each one remain in that situation in life in which he was called.
+
+---
+
+"There is something that bothers be about all of this, Chad. It seems like all of this circumcision debate is very male centered. Circumcision doesn't apply to women at all.
