@@ -1882,4 +1882,9 @@ Chad and Stacy left Solomon's house and started driving back to Podunk. For some
 
 "Why do you think God didn't actually say that?" asked Stacy.
 
-"Because I believe God can tell each of us what we should do, but we do not have the right to decide for someone else. Abraham was 99 years old when he circumcised himself. His first son Ishmael was 13 years old when he was circumcised. The Bible does not tell us whether Abraham gave Ishmael a choice or gave his servants any choice. With the information we are given, it sounds like Abraham went on some kind of penis cutting rampage.
+"Because I believe God can tell each of us what we should do, but we do not have the right to decide for someone else. Abraham was 99 years old when he circumcised himself. His first son Ishmael was 13 years old when he was circumcised. The Bible does not tell us whether Abraham gave Ishmael a choice or gave his servants any choice. With the information we are given, it sounds like Abraham went on some kind of penis cutting rampage. I just hope that it is not as bad as it sounds and I also have concerns about the slavery aspect of it.
+
+"You mean because the servants were also not given a choice in circumcision?" asked Stacy?
+
+"Yes, but not only that. The servants were very much like slaves and were bought from other nations. I always felt sorry for Hagar and Ishmael. You know the stories about them don't you?" asked Chad.
+
