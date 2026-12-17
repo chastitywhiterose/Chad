@@ -1910,4 +1910,17 @@ Chad and Stacy left Solomon's house and started driving back to Podunk. For some
 
 ---
 
-"There is something that bothers be about all of this, Chad. It seems like all of this circumcision debate is very male centered. Circumcision doesn't apply to women at all.
+"There is something that bothers be about all of this, Chad. It seems like all of this circumcision debate is very male centered. Circumcision doesn't apply to women at all and I don't know how to feel about that," said Stacy.
+
+"Correct. First of all in ancient times women were not considered people with a mind of their own. Second, I am assuming there is nothing to cut off either, but you are an adult that can make your own decisions regarding what God tells you to do."
+
+"How do you personally feel about being circumcised?" asked Stacy.
+
+"I don't feel strongly about it because I have not known anything else. It was also done to me as a baby and therefore not my choice. But now as an adult, I think the larger point is that we must make sure that nothing becomes an idol that means more to us than God. Therefore, we must cut off anything that separates us from becoming what we must be. It may not always be the foreskin of a penis that needs to be cut off but perhaps, wealth, fame, reputation, or even family relationships have to be cut off for the greater good.
+
+"Just like we have to sacrifice approval from our fathers in order to obey God's calling for our own lives and for the safety of our future children," said Stacy.
+
+"Exactly, for the greater good, sometimes sacrifices must be made. Sometimes we have to cut off part of a dick and sometimes we have to cut people out of our lives who act like a dick," said Chad.
+
+
+
