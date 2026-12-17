@@ -1874,7 +1874,7 @@ Chad and Stacy left Solomon's house and started driving back to Podunk. For some
 
 "I will let you make the call when it comes to circumcision of boys. I don't have a penis or know what the outcome will be for someone who has a foreskin or not. What I want to know is, do you think it has any religious significance?"
 
-"I think it does. You may not know this, but men generally take great pride in their penis and brag about its size. Although it seems silly, I can see the significance of circumcision as a covenant with God. When a man, Jewish or otherwise, makes a vow and says that nothing will stand between him and God, he can follow the example of Abraham and other Jews and remove his foreskin as a message to say that his value comes from being a covenant with God rather than the size of his dick," said Chad.
+"I think it does. You may not know this, but men generally take great pride in their penis and brag about its size. Although it seems silly, I can see the significance of circumcision as a covenant with God. When a man, Jewish or otherwise, makes a vow and says that nothing will stand between him and God, he can follow the example of Abraham and other Jews and remove his foreskin as a message to say that his value comes from being in a covenant with God rather than the size of his dick," said Chad.
 
 "So you're not for or against circumcision, but believe that it is a choice a man must make when he is old enough to make the choice for himself?" asked Stacy.
 
