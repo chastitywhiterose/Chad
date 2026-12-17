@@ -1888,3 +1888,14 @@ Chad and Stacy left Solomon's house and started driving back to Podunk. For some
 
 "Yes, but not only that. The servants were very much like slaves and were bought from other nations. I always felt sorry for Hagar and Ishmael. You know the stories about them don't you?" asked Chad.
 
+"Yes, Sarah could not have children, so she came up with the idea that Abraham could have sex with her Egyptian servant Hagar, and then have a son born from her instead," said Stacy.
+
+"Exactly. This was Sarah's idea, and Abraham was dumb enough to go along with it, but I want you to know going forward that if you were my wife, I would never have sex with another woman even if you told me to. I think both Sarah and Abraham were wrong for doing this. Sarah may have thought that Ishmael was her son because she owned Hagar and therefore also owned Ishmael, but nobody has the right to own another person. Not a slave, not a child, and not another species of animal either.
+
+"I am against slavery and ownership of others too. I don't know why these things are in the Bible and I have never felt comfortable with them either, but what are your thoughts on these events?"
+
+"Stacy, I am glad these stories are in there because it shows that people like Abraham and Sarah were flawed human beings that did things wrong sometimes. We can look at the mistakes in Genesis chapters 16 and 17 as examples of what we should not be doing," said Chad.
+
+"Then we agree that nobody will have sex with slaves or circumcise babies because they cannot make a choice for themselves?"
+
+"Correct. And if we have a boy who later decides in his life that he wants to identify as a Jew and everything that goes with it, including circumcision, I will pay to have it done in a safe medical environment.
