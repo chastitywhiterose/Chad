@@ -1922,5 +1922,4 @@ Chad and Stacy left Solomon's house and started driving back to Podunk. For some
 
 "Exactly, for the greater good, sometimes sacrifices must be made. Sometimes we have to cut off part of a dick and sometimes we have to cut people out of our lives who act like a dick," said Chad.
 
-
-
+Chad and Stacy talked about many more controversial topics before they arrived back in Podunk. They talked about possible career choices, Christian and Jewish holidays, public school versus homeschooling for their theoretical future children, and what kinds of pets they would have.
