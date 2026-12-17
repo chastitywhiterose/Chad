@@ -1865,3 +1865,21 @@ Chad and Stacy left Solomon's house and started driving back to Podunk. For some
 "Because you have spent your life proving yourself to be a better man than your father was. I respect you for who you have chosen to be, not because of who your ancestors were," said Stacy.
 
 "We still have quite some time before we are home. We might as well talk about our plans. How do you feel about circumcision?
+
+# Chapter 25: The Covenant of Circumcision
+
+"Why do you ask me about circumcision, Chad?" asked Stacy.
+
+"It is a pretty big deal in Judaism, although Christians have different opinions on it. I don't even feel very strongly about it myself, but it is good to be prepared for every possibility that will arise when raising kids. I asked you about it because if and when we have children, there are rituals, holidays, customs, where we have to make a choice about which is the highest priority," said Chad.
+
+"I will let you make the call when it comes to circumcision of boys. I don't have a penis or know what the outcome will be of someone who has a foreskin or not. What I want to know is, do you think it has any religious significance?"
+
+"I think it does. You may not know this, but men generally take great pride in their penis and brag about its size. Although it seems silly, I can see the significance of circumcision as a covenant with God. When a man, Jewish or otherwise makes a vow and says that nothing will stand between himself and God, he can follow the example of Abraham and other Jews and remove his foreskin as a message to say that his value comes from being a covenant with God rather than the size of his dick," said Chad.
+
+"So you're not for or against circumcision, but believe that it is a choice a man must make when he is old enough to make the choice for himself?" asked Stacy.
+
+"Yes, for example, I believe that Abraham had a right to cut off his own foreskin as a covenant with God, but I don't think he had a right to do it to anyone else. Genesis Chapter 17 says that God commanded Abraham to circumcise every male in his household including his servants, but I don't believe God actually told him that or required it," said Chad.
+
+"Why do you think God didn't actually say that?" asked Stacy.
+
+"Because I believe God can tell each of us what we should do, but we do not have the right to decide for someone else. Abraham was 99 years old when he circumcised himself. His first son Ishmael was 13 years old when he was circumcised. The Bible does not tell us whether Abraham gave Ishmael a choice or gave his servants any choice. With the information we are given, it sounds like Abraham went on some kind of penis cutting rampage.
