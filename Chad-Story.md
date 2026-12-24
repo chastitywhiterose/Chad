@@ -1938,7 +1938,7 @@ Chad and Stacy arrived in Podunk after a long drive from St. Louis. Chad dropped
 
 "No, I wouldn't; that verse only applies to men having sex with men. Lesbians are not real, and two women can't have sex because neither has a penis," said Mark.
 
-"Dad, you have a lot to learn about sexuality. Gay and lesbian relationships are not all about sex. It is about finding someone you spend your life with and share in all experiences. All the same rules for a straight marriage also apply to a gay marriage. Whether the two people involved do anything sexual is their business alone to decide and not for people like you to comment on," said Stacy.
+"Dad, you have a lot to learn about sexuality. Gay and lesbian relationships are not all about sex. It is about finding someone you spend your life with and share in all experiences. All the same rules for a straight marriage also apply to a gay marriage. Whether the two people involved do anything sexual is for them alone to decide and not for people like you to comment on," said Stacy.
 
 "You've been hanging around Chad too much. You are starting to sound like him when you speak about these things," said Mark.
 
@@ -1966,33 +1966,48 @@ You have it backward. I have always had gay friends, and I learned a lot by read
 
 "It is different when God tells you to do something than when you decide on your own to change what God gave you," said Mark.
 
-"Dad, you wear glasses because you have bad eyesight. You always wear your silly hat because you went bald before I was born, and you drive a car because you decided using the legs God gave you wasn't enough. Seems to me you make plenty of decisions without receiving a command from God just to please your own vanity," said Stacy.
+"Dad, you wear glasses because you have bad eyesight. You always wear your silly hat because you went bald before I was born, and you drive a car because you decided using the legs God gave you wasn't enough. Seems to me you make plenty of decisions without receiving a command from God to please your own vanity," said Stacy.
 
-"I can't take this anymore. I am going to bed, but in any case I am glad you are home and safe. I still love you even though I don't agree or understand people like you or Chad," said Mark.
+"I can't take this anymore. I am going to bed, but in any case I am glad you are home and safe. I still love you even though I don't agree with or understand people like you or Chad," said Mark.
 
-Mark and Stacy went to bed and pondered on all these events. Chad was also sleeping peacefully at his house until he heard a loud knock on his door. He opened it and there was a crew of people outside his door with microphones and cameras.
+Mark and Stacy went to bed and pondered on all these events. Chad was also sleeping peacefully at his house until he heard a loud knock on his door. He opened it, and there was a crew of people outside his door with microphones and cameras.
 
 "Hello, can I help you?" said Chad.
 
-"Yes, I am Rachel and we are with the The Advocate magazine. Are you Chad Isaac from the video at Podunk Church?" said Rachel.
+"Yes, I am Rachel, and we are with The Advocate magazine. Are you Chad Isaac from the video at Podunk Church?" said Rachel.
 
 "I am the only Chad in Podunk, but what do you mean about a video?" said Chad.
 
-"Watch this?" said Rachel as she pulled out a laptop and played a video recording of Pastor Mark's sermon where he argued with John and Chad".
+"Watch this?" said Rachel as she pulled out a laptop and played a video recording of Pastor Mark's sermon where he argued with John and Chad.
 
-"I was there all right but I didn't know this was recorded. Where did you get this video?"
+"I was there, but I didn't know this was recorded. Where did you get this video?"
 
-"Gabby from the Podunk Times sent us the video file on a CD-ROM disc and said we might be interested because of the topic of Don't Ask Don't Tell," said Rachel.
+"Gabby from the Podunk Times sent us the video file on a CD-ROM disc and a letter that said we might be interested because of the topic of Don't Ask, Don't Tell," said Rachel.
 
-"Look, I didn't mean for this to be public. I just wanted to let the pastor know he was out of line and should leave people's private lives alone," said Chad.
+"That's no surprise. Gabby the Gossip is always looking for a dramatic story. I am sorry I don't have much to say; I didn't mean for this to be public. I just wanted to let the pastor know he was out of line and should leave people's private lives alone," said Chad.
 
 "But would you mind sharing your thoughts about gay people serving in the military?" said Rachel.
 
-And when Chad saw that all these people came to get his opinion on Don't Ask Don't Tell, he realized he wasn't going to get rid of them easily, so he told the exact truth as he understood it.
+And when Chad saw that all these people came to get his opinion on Don't Ask, Don't Tell, he realized he wasn't going to get rid of them easily, so he told the exact truth as he understood it.
 
 "Yes, I would encourage anyone, whether gay or straight, not to join the military. I want my friends to live and not die in senseless wars or have to live with the guilt that they killed people in those wars," said Chad.
 
-"Are you a pacifist, Chad?" 
+"Are you a pacifist, Chad?" said Rachel.
 
+"Yes. I am a pacifist because I am a Christian. Jesus told us to be peacemakers. He taught us to love our enemies and pray for those who persecute us. I don't think you can make peace with guns, bombs, and tanks.
+
+---
+
+***Matthew 5:7 Blessed are the merciful, for they will be shown mercy. 8 Blessed are the pure in heart, for they will see God. 9 Blessed are the peacemakers, for they will be called the children of God.***
+
+---
+
+"That is a nice sentiment, but I want to know: are you for or against gay people having the right to serve in the military? If so, should they need to keep their sexual orientation private or be open about it?" asked Rachel.
+
+"If gay people want to join the military, whether secretly or openly makes no difference to me. It should be their legal right to do so. But I wouldn't advise it because I don't want my gay friends to die. I think it is a bad career choice," said Chad.
+
+"So you mean that people should have the right to do something, even if you think it is wrong?" said Rachel.
+
+"Yes, because stopping people from joining the military when they want to is just as wrong as forcing people like me to join via a draft. I believe in adults choosing what to do with their lives, but I wouldn't join the military under any circumstances because I don't agree with the lifestyle," said Chad.
 
 
