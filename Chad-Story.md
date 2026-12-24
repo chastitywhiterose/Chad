@@ -1923,3 +1923,76 @@ Chad and Stacy left Solomon's house and started driving back to Podunk. For some
 "Exactly, for the greater good, sometimes sacrifices must be made. Sometimes we have to cut off part of a dick, and sometimes we have to cut people out of our lives who act like a dick," said Chad.
 
 Chad and Stacy talked about many more controversial topics before they arrived back in Podunk. They talked about possible career choices, Christian and Jewish holidays, public school versus homeschooling for their theoretical future children, and what kinds of pets they would have.
+
+# Chapter 26: Into the Lions' Den
+
+Chad and Stacy arrived in Podunk after a long drive from St. Louis. Chad dropped Stacy off at home before he went home for a good night's sleep. Stacy's dad, Pastor Mark, was having dinner when she arrived.
+
+"Where have you been for the past three days?" said Mark.
+
+"I went with Chad to meet his dad in St. Louis," said Stacy.
+
+"And you didn't think to inform me that you were leaving town?" said Mark.
+
+"I thought about it, but I don't trust you to know where I am going or who I am with. After the way you talked to Chad and John at church, I realized that if I had been a lesbian, you would have tried to put me to death as stated in Leviticus 20:13," said Stacy.
+
+"No, I wouldn't; that verse only applies to men having sex with men. Lesbians are not real, and two women can't have sex because neither has a penis," said Mark.
+
+"Dad, you have a lot to learn about sexuality. Gay and lesbian relationships are not all about sex. It is about finding someone you spend your life with and share in all experiences. All the same rules for a straight marriage also apply to a gay marriage. Whether the two people involved do anything sexual is their business alone to decide and not for people like you to comment on," said Stacy.
+
+"You've been hanging around Chad too much. You are starting to sound like him when you speak about these things," said Mark.
+
+You have it backward. I have always had gay friends, and I learned a lot by reading books and magazines. The fact that Chad and I happen to agree on loving people as Jesus would, regardless of their sexual orientation, is just a great coincidence," said Stacy.
+
+"I am not against loving people; I just don't agree with the gay lifestyle. But I have a different question: What were you meeting Chad's dad for?" said Mark.
+
+"It was Chad's idea. He wanted me to know more about his family before we decide to get married," said Stacy.
+
+"Are you sure you're not rushing into this relationship too suddenly?" said Mark.
+
+"Ever since I turned 18, you have tried talking me into finding a husband. Don't change your mind now that I finally found the one. Besides, you couldn't stop us if you tried. This is our business and not a decision you get to make for us. The same goes for the gay people. I won't ask, and I won't tell who is gay because if people like you find out, you will either make their life a living hell or kill them and then tell people that they went to hell.
+
+"I am just trying to follow God's word. Homosexuality is not God's will, and I am not judging, just warning people so they can avoid God's judgment," said Mark.
+
+"Then perhaps you should learn more about the people you are trying to warn. As for your earlier statements about lesbians, for the record, some women do have penises. Male-to-female transgender people sometimes keep the penis they had as a man. Others have the money to remove it surgically," said Stacy.
+
+"People should not modify their bodies. God made us the way we are supposed to be," said Mark.
+
+"What about circumcision then?" said Stacy.
+
+"What does that have to do with transgender people?"
+
+"It's very simple. If our bodies are made the way God intended, then circumcision is wrong, and the Jews have been sinning for thousands of years by cutting the foreskin of the penis off. But if sometimes it is better for someone to cut something off for personal or religious convictions, then you can't say body modification is always wrong," said Stacy.
+
+"It is different when God tells you to do something than when you decide on your own to change what God gave you," said Mark.
+
+"Dad, you wear glasses because you have bad eyesight. You always wear your silly hat because you went bald before I was born, and you drive a car because you decided using the legs God gave you wasn't enough. Seems to me you make plenty of decisions without receiving a command from God just to please your own vanity," said Stacy.
+
+"I can't take this anymore. I am going to bed, but in any case I am glad you are home and safe. I still love you even though I don't agree or understand people like you or Chad," said Mark.
+
+Mark and Stacy went to bed and pondered on all these events. Chad was also sleeping peacefully at his house until he heard a loud knock on his door. He opened it and there was a crew of people outside his door with microphones and cameras.
+
+"Hello, can I help you?" said Chad.
+
+"Yes, I am Rachel and we are with the The Advocate magazine. Are you Chad Isaac from the video at Podunk Church?" said Rachel.
+
+"I am the only Chad in Podunk, but what do you mean about a video?" said Chad.
+
+"Watch this?" said Rachel as she pulled out a laptop and played a video recording of Pastor Mark's sermon where he argued with John and Chad".
+
+"I was there all right but I didn't know this was recorded. Where did you get this video?"
+
+"Gabby from the Podunk Times sent us the video file on a CD-ROM disc and said we might be interested because of the topic of Don't Ask Don't Tell," said Rachel.
+
+"Look, I didn't mean for this to be public. I just wanted to let the pastor know he was out of line and should leave people's private lives alone," said Chad.
+
+"But would you mind sharing your thoughts about gay people serving in the military?" said Rachel.
+
+And when Chad saw that all these people came to get his opinion on Don't Ask Don't Tell, he realized he wasn't going to get rid of them easily, so he told the exact truth as he understood it.
+
+"Yes, I would encourage anyone, whether gay or straight, not to join the military. I want my friends to live and not die in senseless wars or have to live with the guilt that they killed people in those wars," said Chad.
+
+"Are you a pacifist, Chad?" 
+
+
+
