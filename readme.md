@@ -1,5 +1,7 @@
 # The Story of Chad
 
+The man who changed the heart of Podunk
+
 Chastity White Rose
 
 # Introduction
@@ -26,9 +28,10 @@ The conversation went like this:
 
 "Thanks, Chad! By the way, what did you think about the sermon on Sunday?" said Matthew.
 
-"Can you remind me what it was? I wasn't paying any attention. I just go so my dad doesn't say I am not a Christian," said Chad.
+"Can you remind me what it was? I wasn't paying much attention," said Chad.
 
 "I remember it. Pastor Mark was reading from Romans chapter 1," said Luke.
+
 "That's right, it was about idolatry. People created things that they worshipped instead of God, who created those things," said John.
 
 "I don't remember that part at all. I was talking about verses 24 to 27, where it says God gave people over to their sexual desires. What do you guys think that was about?" said Matthew.
@@ -198,7 +201,6 @@ After this conversation, Chad and Matt had a better understanding of each other.
 tight-knit community.
 
 Matt was actually more surprised that Chad was a virgin. It was unheard of for a man of his age to have never had sex with anyone. Of course, it was against the teachings of the church for anyone to have sex outside of marriage, but it still happened all the time, and so Matt had falsely assumed Chad was like the rest.
-
 
 If anything was clear, it was that Chad really was not like the other guys. He looked like a man. Chad had the best success and reputation in town, but his heart was kind. That day, Matt learned that he could talk
 to Chad about anything.
@@ -1432,11 +1434,11 @@ Genesis 19:5 They called out to Lot and asked, “Where are the men who came to 
 
 "I only use the King James Bible because I can get copies cheaply and it is out of copyright, so I don't have to pay royalties for using it. But I recommend using whatever helps you in your studies. In any case, the point of the story is that the people in the city were so wicked that men wanted to have sex with men. Because Lot was righteous and tried to protect his guests, they warned him to flee so that his family could be spared from God's judgment," said Mark.
 
-"I must disagree, Pastor. Lot was not righteous by any stretch of the imagination. Consider verse 8, where he offered his virgin daughters to the men of Sodom and asked them to rape his daughters instead of his guests. He doesn't sound like he is any better than the wicked men of Sodom", said Chad.
+"Pastor, Lot was not very righteous. Consider verse 8, where he offered his virgin daughters to the men of Sodom and asked them to rape his daughters instead of his guests. He doesn't sound like he is any better than the wicked men of Sodom", said Chad.
 
 "Look, Chad, I must agree with you on that. Lot was not perfect, but even he recognized that raping women is not as sinful as men raping other men. He was offering his daughters as the lesser of two evils", said Mark.
 
-"How does this story relate to the military policy of Don't Ask, Don't Tell?" asked Chad.
+"I am not sure if raping Lot's daughters was the lesser of the two evils, but how does this story relate to the military policy of Don't Ask, Don't Tell?" asked Chad.
 
 "My message is simple: as a society, the United States of America has become too accepting of homosexuals and their depraved lifestyle. We must vote against politicians who are lenient on sexual sin, or else God will have no choice but to judge us just as he did Sodom and Gomorrah," said Mark.
 
@@ -1565,3 +1567,447 @@ John 3:16 For God so loved the world, that he gave his only begotten Son, that w
 "You are in no way qualified to tell me what the story means, and you are not nearly as much of a good Christian as I thought you were," said Mark.
 
 "Pastor, your opinion of me does not matter. This is between God and me. For the record, the story I told is based on God's judgment in Matthew chapter 25 starting at verse 31. I mixed it with the parable of the talents by turning the three servants into homosexuals for the sake of making a point that the children will remember on the day you tell them that God hates them for being homosexual or whatever sin you are picking on at the time. Am I perfect? No, but take the log out of your eye before you judge the speck in mine. I will let God be the judge between us when the day comes," said Chad.
+
+# Chapter 21: Down to the River to Pray
+
+Stacy followed Chad after he left the churchyard, and they talked.
+
+"Don't feel bad about what my dad said, Chad. You were right when you said my dad missed the point of the Sodom and Gomorrah story. So did I, but I like the way you explained it to him", said Stacy.
+
+"What was special about what I said?" asked Chad.
+
+"Where others only see God's judgment, you see that God saved Lot, not because he deserved it, but because he attempted to protect his guests, even though he was flawed. He was probably the closest to righteous there was, but still made mistakes", said Stacy.
+
+"Lot represents us all, Stacy. None of us are perfect, but righteousness is trying to do the right thing in the best way we know how. Pastor Mark was right that Lot was probably trying to do the right thing, though I think Lot sending his daughters into a crowd to be raped is probably not the right thing and could be the greater of two evils. More importantly, Stacy, I want to ask you, Stacy, did I do the right thing to interrupt Pastor Mark's sermon?"
+
+"Are you kidding? He was being rude to John, who was asking good questions, and besides, I haven't had this much fun in years. My father can be quite selfish and hateful, though he claims to be righteous because he is a pastor. He is wrong to say you are not a good Christian," said Stacy.
+
+"Thanks, Stacy. I really try to do what is right, but I am not perfect, and I got really angry with what the pastor was saying."
+
+"What did he say that got you so angry?" asked Stacy.
+
+"It was two things, really. First, he was against don't ask, don't tell because he wants homosexuals to be identified and executed. Second, it was the implication that somehow homosexual rape was worse than heterosexual rape. Nobody should be raping anyone, and I think God was actually more merciful than I would have been. I don't think I would have even saved Lot, but that is why I am not God nor the judge. I hope that God is merciful to my gay friends and me, just like in the Parable of the 3 Gays that I told the children", said Chad.
+
+"That was a good Story. I didn't know you cared so much about the homosexuals, Chad", said Stacy.
+
+"Of course I do. They are still people, and they are still God's children. I don't believe them to be any better or worse than I am just because they were born with different feelings than heterosexuals have", said Chad.
+
+"Chad, where exactly are we?" asked Stacy.
+
+"We are in the woods near the river. Every week I go down to the river to pray and ask God for guidance on what I should do to live according to his will. I am really confused about what just happened at church, and I know I caused a lot of trouble, even if I had the right intentions."
+
+"Chad, you said you had gay friends. Was this because you were worried about them?"
+
+"I only know two gay people, and one of them committed suicide years ago."
+
+"Who was he?" asked Stacy.
+
+"His name was Adam. In elementary school, he once wrote a love note to another boy in class named Steve. One of the mean bullies in the class found it and made fun of Adam. They said, "God made Adam and Eve, not Adam and Steve". The 6-year-old boy Adam was called a faggot and a homosexual. These were words I didn't even understand at the time, but I told the meanest boy, Bruce, to stop picking on Adam. When he didn't stop, I punched him in the face and broke his nose. I got in big trouble, of course, but I was angry and didn't know what else to do."
+
+"But what happened to Adam?" asked Stacy.
+
+"The bullying never stopped. One day, Adam found his father's gun and shot himself and died. He couldn't take it anymore. Ever since then, when I hear people say that homosexuals go to hell, I can't help but think of Adam, who was clearly gay, but didn't really do anything wrong. That is why I must believe in a God who has mercy on the homosexuals and punishes those who did nothing but hurt them."
+
+Chad began to move the big rocks away from the flow of water. Stacy saw this and decided to ask him about it.
+
+"Chad, why are you moving the rocks?" asked Stacy.
+
+"I move the largest rocks so that the water can flow and stay clean for the animals to drink. Water that stays in the same place becomes filthy and full of disease. The animals have to drink water from somewhere, and the cleaner I can make it for them, the better.
+
+"Chad, you are full of compassion for everyone. You care about everyone whether they are human or another animal, whether they are straight or gay, male or female."
+
+"Yes, I do. However, I can't save them from harm in either this life or the next. I often wonder what will happen to people like Adam. Children like him are told that God hates them. One group that calls itself the Westboro Baptist Church goes to events and holds signs that say things like "Fags Die, God Laughs". I don't think anyone so full of hate can be a Christian.
+
+"What about those who kill animals for food?" said Stacy.
+
+"I don't think you can love God while killing the innocent. I don't think that we need to eat animals, nor do we need to have religious ritual sacrifices."
+
+"I agree with you, Chad. I don't know how to talk to others about it, but I think the Christian way is the Vegan way. I just don't know how to explain my viewpoint or what to do about the parts of the Bible containing animal sacrifice. What is your opinion on the difficult verses?"
+
+"I don't really know which parts of the Bible to believe either. Maybe I am just cherry-picking the parts I like and ignoring the others. But I am inspired by Daniel and his friends who refused the king's meat and ate only vegetables. I also don't believe we were ever made to eat animals. God clearly said in the book of Genesis that the plants were for humans and animals to eat. That is how it was in the Garden of Eden before there was any sin.
+
+## Genesis 1:29
+
+---
+
+Genesis 1:29 Then God said, “I now give you every seed-bearing plant on the face of the entire earth and every tree that has fruit with seed in it. They will be yours for food. 30 And to all the animals of the earth, and to every bird of the air, and to all the creatures that move on the ground—everything that has living breath in it—I give every green plant for food.” It was so.
+
+---
+
+"I agree, Chad. The first humans ate only plants, but something clearly went wrong in chapter 3 when Adam and Eve ate the fruit God told them not to", said Stacy.
+
+"I don't understand that part of the story at all. Why was the tree of the knowledge of good and evil there if humans were not supposed to eat it? A lot of context is missing from the story, but I would have liked to live in a world where we could just walk around naked and eat fruit from trees.", said Chad.
+
+"If you want to live the way God intended, we could first buy some apples and oranges and then take off our clothes and eat them," said Stacy.
+
+"Save it for the honeymoon, Stacy!" said Chad.
+
+"I look forward to it, Chad. But when are we getting married?" said Stacy.
+
+"Stacy, are you joking or do you really want to marry me?"
+
+"I'm not joking. As long as I live, I don't expect to find another man who loves everyone equally, including the animals and even the homosexuals. You have God's love in everything you do. I know you are not perfect, but you are as close to perfect as a human can get.
+
+"If you're that serious, there is one thing we should do before our relationship goes any further," said Chad.
+
+"What did you have in mind?" asked Stacy.
+
+"Obviously, I have met your father, but it is time for you to meet my father!" said Chad.
+
+"Okay, I will meet your father, but why do you want me to?" asked Stacy.
+
+"Because I want you to know what kind of family you're getting into", said Chad.
+
+"If they are anything like you, I am sure we will get along fine", said Stacy.
+
+"Then go home and pack your things, because we are driving to St. Louis!" said Chad.
+
+Stacy went home to pack, and Chad stayed at the river and prayed for wisdom and forgiveness. Forgiveness not for anything he had done, but forgiveness in advance for what he was going to do by bringing Stacy to meet his father.
+
+# Chapter 22: Saint Louis Road Trip
+
+Chad and Stacy were on the road to St. Louis to meet Chad's father. Stacy had some questions.
+
+"Chad, why does your dad live in St. Louis when you live in Podunk?" said Stacy.
+
+"He retired from trying to run the farm in Podunk. There were better economic opportunities for jobs in St. Louis. He left me the house, and I visit him once or twice a year depending on how nice he is being at the time. You can ask him more about St. Louis when you meet him.
+
+"So, he's not nice very often?" said Stacy.
+
+"Well, I should warn you, he is not that different from your dad in terms of his tendency to judge people. He will probably ask you some tough questions. You can take comfort in knowing that I won't love you any less no matter what happens with my dad, but you may come to understand me better after this trip," said Chad.
+
+"Now I am a little nervous. Are you sure this is a good idea?" asked Stacy.
+
+"Good or bad, my curiosity will probably be the ruin of me. But the timing couldn't be better. I need a break from Podunk after what happened at church. By the way, did you mention to your dad that you were going to be gone for a few days?" said Chad.
+
+"No, not after the way he talked to you. I have no interest in talking with him until he at least apologizes to you," said Stacy.
+
+"Don't hold your breath, but we can discuss how we will handle our relatives. Just because we are a couple does not mean I expect to be friends with your dad, nor do I expect you to like my dad. But just meet him this one time and then decide what you think."
+
+"What about the rest of your family? Where did they go?" asked Stacy.
+
+"My parents divorced years ago. My mother, Sharon, is a musician and a gardener in California. My sister Charlotte is probably traveling somewhere, but I don't talk to her often. My dad is just the most local. Look, we are here," said Chad.
+
+Chad knocked on the door to his father's house. His dad answered the door and looked surprised.
+
+"Hello, Dad. I wanted to surprise you. I brought my girlfriend Stacy all the way from Podunk! Stacy, this is my dad, Solomon Isaac," said Chad.
+
+Shalom, my son. What have you been doing with yourself in Podunk? There is not much that town has to offer for a talented soccer player like you," said Solomon.
+
+"The town is quiet, and I prefer nature. Besides, I still participate in all soccer games in Podunk and all the rival teams from other towns," said Chad.
+
+"You really should consider moving to St. Louis at some point. Bigger things and opportunities are here, my boy," said Solomon.
+
+"Actually, I was hoping you could tell Stacy about St. Louis and why you moved here," said Chad.
+
+"Alright, I moved here ten years ago because Saint Louis is the oldest Soccer Capital of America. There is a long history of Soccer since the 1870s. It is also home to the largest Chess club in Missouri," said Solomon.
+
+"Do you play Soccer and Chess as Chad does?" said Stacy.
+
+"I taught him everything he knows about Soccer. I win tournaments at the Chess club because my mind is sharp, but I am too old to play Soccer professionally anymore. I also moved here to be with my fellow Jews. St. Louis has the largest Jewish population in Missouri."
+
+"Chad, you never mentioned your family was Jewish," said Stacy.
+
+"It's really nothing special," said Chad.
+
+"Nothing special? Are you even serious about this girlfriend if you haven't told her anything about your heritage?" said Solomon.
+
+"I have a different heritage now. You wouldn't understand," said Chad.
+
+"We can discuss it over dinner. Are you hungry?" asked Solomon.
+
+"Probably not for what you are serving, but it's okay. I brought my own food," said Chad.
+
+Solomon glared at Chad with suspicious eyes that Stacy usually saw on her own father's face when he did not approve of something about her. Chad and Stacy shared a glance that could be translated as: we are in for a rough conversation.
+
+# Chapter 23: Sacrifice for the Greater Good
+
+Solomon invited Chad and Stacy inside, and they sat down at the dinner table. Solomon brought out his cooked mutton. Chad opened his suitcase and pulled out a box of green grapes, a loaf of bread, and two packages of tofu.
+
+"Stacy, we can share the grapes, and I have tofu for us both too," said Chad.
+
+"What the heck is tofu?" asked Solomon.
+
+"It is the most popular meat alternative for vegetarians and vegans. It was invented by the Chinese two thousand years ago. It is made from fermented soybeans and compressed into convenient blocks to be cut and used for any purpose.
+
+"Why would you need a meat alternative? I took you hunting and fishing all the time as a kid, and you ate meat then", said Solomon.
+
+"That's the thing, Dad, I am not a child anymore, and I made a promise not to kill any animals anymore. I don't feel right about it, and I see no difference between eating animals and eating humans," said Chad.
+
+"That IS the difference, son. We are human, and God gave us dominion over the animals. We can eat them as we please. Besides, why go to the store and pay for something when you can go out in the woods and kill it yourself," said Solomon.
+
+"Don't ruin my appetite, father. Killing is not only wrong, but it is also extremely gross. I hated cleaning fish and draining the blood of all the animals you shot. Besides, I bet you paid for that sheep you are eating," said Chad.
+
+"Of course I did. Missouri isn't full of wild sheep like it is deer. Sometimes it is nice to have someone do the work for you. I can share some of it with you if you want," said Solomon.
+
+"You are not listening, father. I don't murder animals. It is a violation of the sixth commandment given to Moses in the Torah," said Chad.
+
+"What is the Torah?" asked Stacy.
+
+"The Torah is the first five books of the Tanakh, which is the same as what Christians call the Old Testament," said Chad.
+
+"The commandment only applies to unlawful killing of a human being. It has nothing to do with animals," said Solomon.
+
+"It is all the same to me. Intentional killing of someone is wrong whether or not they look like us, have 2 legs or 4 legs. I won't take part in murder of any species, race, or other group of innocent lives," Said Chad.
+
+"Suit yourself, Chad, but be aware that you are cherry-picking. God commanded us to sacrifice animals many times in Torah and to kill people of other nations throughout the Tanakh," said Solomon.
+
+"But do you really think those were the words of God, or men like you who wanted to kill? Imagine how easy it would be for them to do what they wanted to do and then blame it on God."
+
+"If you think the Tanakh is just made up of words of men, then why bother avoiding murder because of the sixth commandment? What do you even believe anymore?" said Solomon.
+
+"I have found something more dependable to believe in. I am a Christian, and I believe Jesus was the final sacrifice to end all sacrifice. We don't need to torture ourselves feeling bad about our sins, nor do we need to hurt animals. I also never said that everything was just made up by the authors of the Tanakh, but they were clearly flawed humans with their own agenda. Sometimes they were evil but more often just crazy," said Chad.
+
+"Humor me, Chad. Do you think the founding patriarchs were crazy or evil?" said Solomon.
+
+"Abraham clearly had his moments. In Genesis 22, Abraham believed that God told him to go to a mountain in the land of Moriah and offer his son Isaac as a burnt sacrifice. If he had been sane, he would have known that God could not command him to do this. God had already promised Abraham that his descendants would be as numerous as the dust of the earth and the stars in the sky. Why would God perform a miracle to give Abraham and Sarah a son in their old age only to tell him later to kill his son on a mountain?" said Chad.
+
+"Look, Chad. When God tells you to do something, you don't question why; you must obey no matter the consequences. That is why Abraham was a great man. He obeyed what he thought was God's voice. Even if he were mistaken, his obedience is commendable," said Solomon.
+
+"So you believe he could have been wrong about God's command?" said Chad.
+
+"I suppose it is a possibility, but even the text says God was testing Abraham. God sent the angel to stop Abraham before he killed his son with the knife, and then he provided a ram to be used for the sacrifice," said Solomon.
+
+"But why did the ram have to die? The ram did nothing wrong, and it is just as bad to kill it as it would have been to kill Isaac!" said Chad.
+
+"Don't tell me you're one of those overly sensitive bleeding-heart liberals. I raised you to be a real man who accepts death as a part of life. Sometimes, for the greater good, sacrifices must be made," said Solomon.
+
+"Tell me, if God told you to burn me as a sacrifice, would you do it?" said Chad.
+
+"In a heartbeat, son, and it wouldn't be much of a sacrifice. You're a disappointment as a son and a disgrace to our people. You hardly talk to me, you get some strange new religion, and then you pick up some random ugly girlfriend, and she doesn't even know what the Torah is!" said Solomon.
+
+"Excuse me, I am right here!" said Stacy.
+
+"Stacy, I am sorry I brought you here. There is no reasoning with this guy. Let's get out of here," said Chad.
+
+Chad and Stacy got up to leave and walked toward the door until Solomon's spoke another insult to Chad that stopped him in his tracks.
+
+"So you're just going to run away like you always do? You don't even know who you are or what you believe. You might as well be a sissy and marry your gentile girlfriend because you're the worst Jew I have ever seen," said Solomon.
+
+Chad turned around, crying, and replied to his father.
+
+"Dad, if you believed God told you to end your cycle of violence towards animals and be a vegan, would you do it?"
+
+"If it were the will of God, then I would obey just as Abraham did," said Solomon.
+
+"Then you'll have to forgive me, father, because God made my heart and my heart tells me that killing the innocent is wrong. I could never kill another animal just as I could never kill a human. Maybe I am a bad Jew, and maybe I am a bad Christian too, but I can make a promise to you now. I will learn to be a better father than you ever were. I am not ashamed to be a descendant of Abraham, but I am ashamed to have you as my father," said Chad.
+
+"Then why did you even come here to visit?" asked Solomon.
+
+"Because it was a test to see if you had changed since we last spoke. I also thought that you should at least meet my future wife, and maybe you would get along. But since you don't approve of Stacy and me. You will no longer see me, Stacy, or our children someday, but that's how it must be. Sometimes, for the greater good, sacrifices must be made.
+
+# Chapter 24: The Road Back Home
+
+Chad and Stacy left Solomon's house and started driving back to Podunk. For some time, neither of them spoke. Finally, Stacy broke the silence with a question.
+
+"Chad, did this visit with your father go as you expected?" asked Stacy.
+
+"Not at all. I expected he would probably not be a fan of yours, but I didn't expect him to be so rude that he ignored you and insulted you as if you were not even there. I expected him to at least get to know you, but then again, he never did have much respect for women,  whether Jew or Gentile," said Chad.
+
+"Speaking of which, why did you never mention that you were Jewish?" asked Stacy.
+
+"Because I am not. Just because my ancestors followed the religion doesn't mean I have chosen it for myself. As you can tell from my conversation with my father, I still have major problems with the animal sacrifice aspect practiced by the ancient Israelites. However, the sacrifice of Isaac was always particularly traumatic. Whether a human or other animal was killed in a ritual makes no difference. I want no part of it," said Chad.
+
+"How did you become a Christian after being raised as a Jew?" asked Stacy.
+
+"After my family moved to Podunk, I was frequently invited to church and heard people talk about Jesus. Not knowing much at the time, I thought Jesus was a pretty good guy who taught people how to love their neighbor as themselves and healed them," said Chad.
+
+"But did you believe Jesus was only a good man or did you come to see him as God too?" asked Stacy.
+
+"Just like Nicodemus, I believed that the miracles Jesus did were enough evidence that Jesus was at the least, a great prophet, and at most, God in human form," said Chad.
+
+## Nicodemus and Jesus
+
+---
+
+***John 3:1 Now a certain man, a Pharisee named Nicodemus, who was a member of the Jewish ruling council, 2 came to Jesus at night and said to him, "Rabbi, we know that you are a teacher who has come from God. For no one could perform the miraculous signs that you do unless God is with him." 3 Jesus replied, "I tell you the solemn truth, unless a person is born from above, he cannot see the kingdom of God." 4 Nicodemus said to him, "How can a man be born when he is old? He cannot enter his mother's womb and be born a second time, can he?" ***
+
+***5 Jesus answered, "I tell you the solemn truth, unless a person is born of water and spirit, he cannot enter the kingdom of God. 6 What is born of the flesh is flesh, and what is born of the Spirit is spirit. 7 Do not be amazed that I said to you, 'You must all be born from above.' 8 The wind blows wherever it will, and you hear the sound it makes, but do not know where it comes from and where it is going. So it is with everyone who is born of the Spirit." ***
+
+---
+
+"Chad, in your opinion, what is the difference between the sacrifice of Jesus on the cross and the sacrifice of humans or animals in the Old Testament?" asked Stacy
+
+"The difference is that the animals never had a say in the matter. Also, if Abraham had actually sacrificed Isaac, he probably would not be a willing participant. But in the case of Jesus, it is clear from reading the gospels in the New Testament that Jesus told his disciples he was going to die but that he would also rise from the dead in three days?"
+
+"So you find it acceptable because Jesus agreed to it?" asked Stacy.
+
+"No, I still don't find it acceptable, but Jesus decided to do with his life what he wanted. He didn't have to even come to earth and be born as a human baby. The fact that he chose to come here at all makes him the most interesting character I have ever read about," said Chad.
+
+"I agree, but I have never heard you talk about Jesus like that," said Stacy.
+
+"That is because I am still figuring out what it all means. A person doesn't just become a follower or believer of a religion in one day. I still don't feel like I know enough to explain it to other people very well, especially not my father," said Chad.
+
+"Chad, what is the real reason you took me to visit your father?" said Stacy.
+
+"Because I wanted you to understand that just because I am popular and respected in Podunk, I know what it is like to have a father who does not respect my decisions or treat me like an equal person, even if I am an adult and might have something to teach them too," said Chad.
+
+"We certainly have that in common!" said Stacy.
+
+"I just wanted you to know the real me. I may seem confident when it comes to Soccer, Chess, or caring for animals, but to my father, I am still nothing and am just the scared little boy I was years ago. I was too afraid to tell him how I really felt about him killing animals. I also meant what I said back there. If I have kids, I don't want them around my dad because he will teach them nothing but prejudice and violence. I don't want to be the kind of person who kills someone for looking different than me, or rejects them for not being of the same religion as me. I want to respect everyone as much as I can," said Chad.
+
+"I feel the same way about my dad. He certainly made it clear that you and your friends were not welcome at church," said Stacy.
+
+"That is his problem. I don't ever need to step into a church building again in my life. God owns the whole world and is with us everywhere. Nobody has a monopoly on God or has the right to say who God loves or hates," said Chad.
+
+"We could raise our future kids with both religions, Chad," said Stacy.
+
+"How does that work?" asked Chad.
+
+"There are people who call themselves Messianic Jews. They believe Jesus is the Messiah who was prophesied in the Old Testament. You could teach your children the history of your people, but you could also teach them about Jesus just as you did the children at church," said  Stacy.
+
+"You know what, Stacy, I really like that idea, but is that what you want?" said Chad.
+
+"I will tell you what I want, Chad. I want to see a world where people are not so afraid of people different than them. We could all do better by learning a little bit about the religions and cultures of different people around us. If we get married and have children, I only want those children to be more tolerant than our fathers are," said Stacy.
+
+"I think we can manage that easily, but Stacy, why are you so sure I am the one you want to raise kids with?" said Chad.
+
+"Because you have spent your life proving yourself to be a better man than your father was. I respect you for who you have chosen to be, not because of who your ancestors were," said Stacy.
+
+"We still have quite some time before we are home. We might as well talk about our plans. How do you feel about circumcision?
+
+# Chapter 25: The Covenant of Circumcision
+
+"Why do you ask me about circumcision, Chad?" asked Stacy.
+
+"It is a pretty big deal in Judaism, although Christians have different opinions on it. I don't even feel very strongly about it myself, but it is good to be prepared for every possibility that will arise when raising kids. I asked you about it because if and when we have children, there are rituals, holidays, customs, where we have to choose which is the highest priority," said Chad.
+
+"I will let you make the call when it comes to circumcision of boys. I don't have a penis or know what the outcome will be for someone who has a foreskin or not. What I want to know is, do you think it has any religious significance?"
+
+"I think it does. You may not know this, but men generally take great pride in their penis and brag about its size. Although it seems silly, I can see the significance of circumcision as a covenant with God. When a man, Jewish or otherwise, makes a vow and says that nothing will stand between him and God, he can follow the example of Abraham and other Jews and remove his foreskin as a message to say that his value comes from being in a covenant with God rather than the size of his dick," said Chad.
+
+"So you're not for or against circumcision, but believe that it is a choice a man must make when he is old enough to make the choice for himself?" asked Stacy.
+
+"Yes, for example, I believe that Abraham had a right to cut off his own foreskin as a covenant with God, but I don't think he had a right to do it to anyone else. Genesis Chapter 17 says that God commanded Abraham to circumcise every male in his household, including his servants. Still, I don't believe God actually told him that or required it," said Chad.
+
+"Why do you think God didn't actually say that?" asked Stacy.
+
+"Because I believe God can tell each of us what we should do, but we do not have the right to decide for someone else. Abraham was 99 years old when he circumcised himself. His first son Ishmael was 13 years old when he was circumcised. The Bible does not tell us whether Abraham gave Ishmael a choice or gave his servants any choice. With the information we are given, it sounds like Abraham went on some penis-cutting rampage. I really hope that it is not as bad as it sounds, and I also have concerns about the slavery aspect of it.
+
+"You mean because the servants were also not given a choice in circumcision?" asked Stacy.
+
+"Yes, but not only that. The servants were very much like slaves and were bought from other nations. I always felt sorry for Hagar and Ishmael. You know the stories about them, don't you?" asked Chad.
+
+"Yes, Sarah could not have children, so she came up with the idea that Abraham could have sex with her Egyptian servant Hagar, and then have a son born from her instead," said Stacy.
+
+"Exactly. This was Sarah's idea, and Abraham was dumb enough to go along with it, but I want you to know going forward that if you were my wife, I would never have sex with another woman even if you told me to. I think both Sarah and Abraham were wrong for doing this. Sarah may have thought that Ishmael was her son because she owned Hagar and therefore also owned Ishmael, but nobody has the right to own another person. Not a slave, not a child, and not another species of animal either.
+
+"I am against slavery and ownership of others too. I don't know why these things are in the Bible, and I have never felt comfortable with them either, but what are your thoughts on these events?"
+
+"Stacy, I am glad these stories are in there because they show that people like Abraham and Sarah were flawed human beings that did things wrong sometimes. We can look at the mistakes in Genesis chapters 16 and 17 as examples of what we should not be doing," said Chad.
+
+"Then we agree that nobody will have sex with slaves or circumcise babies because they cannot make a choice for themselves?"
+
+"Correct. And if we have a boy who later decides in his life that he wants to identify as a Jew and everything that goes with it, including circumcision, I will pay to have it done in a safe medical environment," said Chad.
+
+"I think that makes a lot of sense, but does circumcision have any meaning for a Christian?" asked Stacy.
+
+"I generally agree with what Paul said in 1 Corinthians chapter 7 about circumcision. It is not circumcision itself that matters, but keeping God's commandments that counts. Nobody should feel the need to be circumcised unless God is specifically telling him that it is important."
+
+---
+
+1 Corinthians 7:17 Nevertheless, as the Lord has assigned to each one, as God has called each person, so must he live. I give this sort of direction in all the churches. 18 Was anyone called after he had been circumcised? He should not try to undo his circumcision. Was anyone called who is uncircumcised? He should not get circumcised. 19 Circumcision is nothing, and uncircumcision is nothing. Instead, keeping God's commandments is what counts. 20 Let each one remain in that situation in life in which he was called.
+
+---
+
+"There is something that bothers me about all of this, Chad. It seems like all of this circumcision debate is very male-centered. Circumcision doesn't apply to women at all, and I don't know how to feel about that," said Stacy.
+
+"Correct. First of all, in ancient times women were not considered people with a mind of their own. Second, I am assuming there is nothing to cut off either, but you are an adult who can make your own decisions regarding what God tells you to do."
+
+"How do you personally feel about being circumcised?" asked Stacy.
+
+"I don't feel strongly about it because I have not known anything else. It was also done to me as a baby and therefore not my choice. But now as an adult, I think the larger point is that we must make sure that nothing becomes an idol that means more to us than God. Therefore, we must cut off anything that separates us from becoming what we must be. It may not always be the foreskin of a penis that needs to be cut off, but perhaps wealth, fame, reputation, or even family relationships have to be cut off for the greater good.
+
+"Just like we have to sacrifice approval from our fathers in order to obey God's calling for our own lives and for the safety of our future children," said Stacy.
+
+"Exactly, for the greater good, sometimes sacrifices must be made. Sometimes we have to cut off part of a dick, and sometimes we have to cut people out of our lives who act like a dick," said Chad.
+
+Chad and Stacy talked about many more controversial topics before they arrived back in Podunk. They talked about possible career choices, Christian and Jewish holidays, public school versus homeschooling for their theoretical future children, and what kinds of pets they would have.
+
+# Chapter 26: Into the Lions' Den
+
+Chad and Stacy arrived in Podunk after a long drive from St. Louis. Chad dropped Stacy off at home before he went home for a good night's sleep. Stacy's dad, Pastor Mark, was having dinner when she arrived.
+
+"Where have you been for the past three days?" said Mark.
+
+"I went with Chad to meet his dad in St. Louis," said Stacy.
+
+"And you didn't think to inform me that you were leaving town?" said Mark.
+
+"I thought about it, but I don't trust you to know where I am going or who I am with. After the way you talked to Chad and John at church, I realized that if I had been a lesbian, you would have tried to put me to death as stated in Leviticus 20:13," said Stacy.
+
+"No, I wouldn't; that verse only applies to men having sex with men. Lesbians are not real, and two women can't have sex because neither has a penis," said Mark.
+
+"Dad, you have a lot to learn about sexuality. Gay and lesbian relationships are not all about sex. It is about finding someone you spend your life with and share in all experiences. All the same rules for a straight marriage also apply to a gay marriage. Whether the two people involved do anything sexual is for them alone to decide and not for people like you to comment on," said Stacy.
+
+"You've been hanging around Chad too much. You are starting to sound like him when you speak about these things," said Mark.
+
+You have it backward. I have always had gay friends, and I learned a lot by reading books and magazines. The fact that Chad and I happen to agree on loving people as Jesus would, regardless of their sexual orientation, is just a great coincidence," said Stacy.
+
+"I am not against loving people; I just don't agree with the gay lifestyle. But I have a different question: What were you meeting Chad's dad for?" said Mark.
+
+"It was Chad's idea. He wanted me to know more about his family before we decide to get married," said Stacy.
+
+"Are you sure you're not rushing into this relationship too suddenly?" said Mark.
+
+"Ever since I turned 18, you have tried talking me into finding a husband. Don't change your mind now that I finally found the one. Besides, you couldn't stop us if you tried. This is our business and not a decision you get to make for us. The same goes for the gay people. I won't ask, and I won't tell who is gay because if people like you find out, you will either make their life a living hell or kill them and then tell people that they went to hell.
+
+"I am just trying to follow God's word. Homosexuality is not God's will, and I am not judging, just warning people so they can avoid God's judgment," said Mark.
+
+"Then perhaps you should learn more about the people you are trying to warn. As for your earlier statements about lesbians, for the record, some women do have penises. Male-to-female transgender people sometimes keep the penis they had as a man. Others have the money to remove it surgically," said Stacy.
+
+"People should not modify their bodies. God made us the way we are supposed to be," said Mark.
+
+"What about circumcision then?" said Stacy.
+
+"What does that have to do with transgender people?"
+
+"It's very simple. If our bodies are made the way God intended, then circumcision is wrong, and the Jews have been sinning for thousands of years by cutting the foreskin of the penis off. But if sometimes it is better for someone to cut something off for personal or religious convictions, then you can't say body modification is always wrong," said Stacy.
+
+"It is different when God tells you to do something than when you decide on your own to change what God gave you," said Mark.
+
+"Dad, you wear glasses because you have bad eyesight. You always wear your silly hat because you went bald before I was born, and you drive a car because you decided using the legs God gave you wasn't enough. Seems to me you make plenty of decisions without receiving a command from God to please your own vanity," said Stacy.
+
+"I can't take this anymore. I am going to bed, but in any case I am glad you are home and safe. I still love you even though I don't agree with or understand people like you or Chad," said Mark.
+
+Mark and Stacy went to bed and pondered on all these events. Chad was also sleeping peacefully at his house until he heard a loud knock on his door. He opened it, and there was a crew of people outside his door with microphones and cameras.
+
+"Hello, can I help you?" said Chad.
+
+"Yes, I am Rachel, and we are with The Advocate magazine. Are you Chad Isaac from the video at Podunk Church?" said Rachel.
+
+"I am the only Chad in Podunk, but what do you mean about a video?" said Chad.
+
+"Watch this?" said Rachel as she pulled out a laptop and played a video recording of Pastor Mark's sermon where he argued with John and Chad.
+
+"I was there, but I didn't know this was recorded. Where did you get this video?"
+
+"Gabby from the Podunk Times sent us the video file on a CD-ROM disc and a letter that said we might be interested because of the topic of Don't Ask, Don't Tell," said Rachel.
+
+"That's no surprise. Gabby the Gossip is always looking for a dramatic story. I am sorry I don't have much to say; I didn't mean for this to be public. I just wanted to let the pastor know he was out of line and should leave people's private lives alone," said Chad.
+
+"But would you mind sharing your thoughts about gay people serving in the military?" said Rachel.
+
+And when Chad saw that all these people came to get his opinion on Don't Ask, Don't Tell, he realized he wasn't going to get rid of them easily, so he told the exact truth as he understood it.
+
+"Yes, I would encourage anyone, whether gay or straight, not to join the military. I want my friends to live and not die in senseless wars or have to live with the guilt that they killed people in those wars," said Chad.
+
+"Are you a pacifist, Chad?" said Rachel.
+
+"Yes. I am a pacifist because I am a Christian. Jesus told us to be peacemakers. He taught us to love our enemies and pray for those who persecute us. I don't think you can make peace with guns, bombs, and tanks.
+
+---
+
+***Matthew 5:7 Blessed are the merciful, for they will be shown mercy. 8 Blessed are the pure in heart, for they will see God. 9 Blessed are the peacemakers, for they will be called the children of God.***
+
+---
+
+"That is a nice sentiment, but I want to know: are you for or against gay people having the right to serve in the military? If so, should they need to keep their sexual orientation private or be open about it?" asked Rachel.
+
+"If gay people want to join the military, whether secretly or openly makes no difference to me. It should be their legal right to do so. But I wouldn't advise it because I don't want my gay friends to die. I think it is a bad career choice," said Chad.
+
+"So you mean that people should have the right to do something, even if you think it is wrong?" said Rachel.
+
+"Yes, because stopping people from joining the military when they want to is just as wrong as forcing people like me to join via a draft. I believe in adults choosing what to do with their lives, but I wouldn't join the military under any circumstances because I don't agree with the lifestyle," said Chad.
+
+
