@@ -2046,7 +2046,11 @@ Matthew 5:43 “You have heard that it was said, ‘Love your neighbor’  and �
 
 "What do you mean, Chad? I don't know the story of Jesus very well because I wasn't raised as a Christian. Can you expand on this?" asked Rachel.
 
-"Absolutely, in Matthew 26:51-56, and in John 18:10 Peter, one of Jesus' disciples pulled out his sword and cut the ear off of the high priest's slave, Malchus. He thought he was protecting Jesus, but instead of thanking him, Jesus reminds him that he has the authority to protect himself and command 12 legions of angels if he needs to. He further reminds Peter that all those who live by the sword will die by the sword,"
+"Absolutely, in Matthew 26:51-56, and in John 18:10 Peter, one of Jesus' disciples pulled out his sword and cut the ear off of the high priest's slave, Malchus. He thought he was protecting Jesus, but instead of thanking him, Jesus reminds him that he has the authority to protect himself and command 12 legions of angels if he needs to. He further reminds Peter that all those who live by the sword will die by the sword," said Chad.
+
+"Chad, is this where you get your views on non-violence from?" asked Rachel.
+
+"Yes, it is one of many examples where Jesus condemned violence, just as I do. I think Jesus' point is that violence always causes more violence in the long run. I also think the situation is even worse today because now violence is achieved through guns and bombs instead of just swords. If Jesus condemned Peter's violence, even when he was trying to defend his teacher, Jesus, then we can be sure he would also condemn many actions by the millitaries of most countries in the world today.
 
 ---
 
