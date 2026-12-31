@@ -2026,4 +2026,20 @@ And when Chad saw that all these people came to get his opinion on Don't Ask, Do
 
 "What about self defense? You would kill to save your own life or that of someone you love, wouldn't you?" asked Rachel.
 
-"
+"Self defense is one of those things that happens in the moment. When someone is attacking you or someone you love, you don't stop and think to philosophize about what action to take. There is simply no time for that. In any case, I would probably seek the most harmless way of stopping the attacker without killing them," said Chad.
+
+"Why bother caring about whether you kill someone who is actively attacking you?" asked Rachel.
+
+"Because I am under a commandment from Jesus Christ to love even my enemies. In Matthew chapter 5, Jesus said to love your enemy and pray for those who persecute you. He then went on to explain that we should be perfect in our love like the heavenly father is and how God shines the sun and sends rain on the righteous and the unrighteous. Therefore, I must do the most loving thing I can, even for someone who may be trying to kill me," said Chad.
+
+## Love your Enemy
+
+---
+
+Matthew 5:43 “You have heard that it was said, ‘Love your neighbor’  and ‘hate your enemy.’  44 But I say to you, love your enemy and  pray for those who persecute you, 45 so that you may be like your Father in heaven, since he causes the sun to rise on the evil and the good, and sends rain on the righteous and the unrighteous. 46 For if you love those who love you, what reward do you have? Even the tax collectors  do the same, don’t they? 47 And if you only greet your brothers, what more do you do? Even the Gentiles do the same, don’t they? 48 So then, be perfect, as your heavenly Father is perfect.
+
+---
+
+"Chad, I must confess, I didn't expect anyone to ever say such things. This Jesus guy sounds pretty radical compared to our modern political world today," said Rachel.
+
+"You should expect no less from a Christian. When someone calls themself a Christian, they should represent the teachings of Jesus and do as he taught us to do. He even allowed himself
