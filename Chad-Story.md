@@ -1984,7 +1984,7 @@ Mark and Stacy went to bed and pondered on all these events. Chad was also sleep
 
 "Gabby from the Podunk Times sent us the video file on a CD-ROM disc and a letter that said we might be interested because of the topic of Don't Ask, Don't Tell," said Rachel.
 
-"That's no surprise. Gabby the Gossip is always looking for a dramatic story. I am sorry I don't have much to say; I didn't mean for this to be public. I just wanted to let the pastor know he was out of line and should leave people's private lives alone," said Chad.
+"That's no surprise. Gabby is always looking for a dramatic story for her newspaper and some people call her "Gabby the Gossip" because she will share things that were meant to be private. I am sorry I don't have much to say; I didn't mean for this to be public. I just wanted to let the pastor know he was out of line and should leave people's private lives alone," said Chad.
 
 "But would you mind sharing your thoughts about gay people serving in the military?" said Rachel.
 
@@ -2010,4 +2010,5 @@ And when Chad saw that all these people came to get his opinion on Don't Ask, Do
 
 "Yes, because stopping people from joining the military when they want to is just as wrong as forcing people like me to join via a draft. I believe in adults choosing what to do with their lives, but I wouldn't join the military under any circumstances because I don't agree with the lifestyle," said Chad.
 
+# Chapter 27: Thou Shalt Not Kill
 
