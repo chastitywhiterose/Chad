@@ -2012,3 +2012,18 @@ And when Chad saw that all these people came to get his opinion on Don't Ask, Do
 
 # Chapter 27: Thou Shalt Not Kill
 
+"Chad, you say you would not join the military under any circumstances, but I am curious, what would you do if the government forced you to join by reinstating the draft," said Rachel.
+
+"I hope it never comes to that, but I would not comply. There comes a time when a person must stand on the principle of what they believe in no matter the cost," said Chad.
+
+"Do you believe that killing is always wrong?" asked Rachel.
+
+"Yes, I think it is always wrong to kill but sometimes people kill and then they try to justify it after the fact. It is nothing more than lying to themselves about what they have really done," said Chad.
+
+"Chad, I must say I am surprised. I wanted your thoughts about whether gays should serve in the military, but now I see your views are part of a larger picture. For you, the question is not whether gay people should be allowed in the military but you are against the military in general," said Rachel.
+
+"Yes, that pretty much sums it up. I guess you could say I take "thou shalt not kill" very seriously," said Chad.
+
+"What about self defense? You would kill to save your own life or that of someone you love, wouldn't you?" asked Rachel.
+
+"
