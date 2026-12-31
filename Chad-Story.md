@@ -2042,4 +2042,16 @@ Matthew 5:43 “You have heard that it was said, ‘Love your neighbor’  and �
 
 "Chad, I must confess, I didn't expect anyone to ever say such things. This Jesus guy sounds pretty radical compared to our modern political world today," said Rachel.
 
-"You should expect no less from a Christian. When someone calls themself a Christian, they should represent the teachings of Jesus and do as he taught us to do. He even allowed himself
+"You should expect no less from a Christian. When someone calls themself a Christian, they should represent the teachings of Jesus and do as he taught us to do. He even allowed himself to be crucified when he could have easily prevented it.
+
+"What do you mean, Chad? I don't know the story of Jesus very well because I wasn't raised as a Christian. Can you expand on this?" asked Rachel.
+
+"Absolutely, in Matthew 26:51-56, and in John 18:10 Peter, one of Jesus' disciples pulled out his sword and cut the ear off of the high priest's slave, Malchus. He thought he was protecting Jesus, but instead of thanking him, Jesus reminds him that he has the authority to protect himself and command 12 legions of angels if he needs to. He further reminds Peter that all those who live by the sword will die by the sword,"
+
+---
+
+Matthew 26:51 But  one of those with Jesus grabbed  his sword, drew it out, and struck the high priest’s slave,  cutting off his ear. 52 Then Jesus said to him, “Put your sword back in its place!  For all who take hold of the sword will die by the sword. 53 Or do you think that I cannot call on my Father and that he would send me more than 12 legions  of angels right now? 54 How then would the scriptures that say it must happen this way be fulfilled?” 55 At that moment Jesus said to the crowd, “Have you come out with swords and clubs to arrest me like you would an outlaw?  Day after day I sat teaching in the temple courts, yet  you did not arrest me. 56 But this has happened so that the scriptures of the prophets would be fulfilled.” Then all the disciples left him and fled.
+
+---
+
+John 18:10 Then Simon Peter, who had a sword, pulled it out and struck the high priest’s slave,  cutting off his right ear.  (Now the slave’s name was Malchus.)  11 But Jesus said to Peter, “Put your sword back into its sheath! Am I not to drink the cup that the Father has given me?”
